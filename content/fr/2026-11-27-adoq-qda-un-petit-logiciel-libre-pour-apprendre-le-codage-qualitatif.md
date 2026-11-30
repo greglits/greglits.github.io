@@ -14,7 +14,7 @@ tags:
 reading_time: 6
 ---
 
-Je mets aujourd'hui en ligne **adoq QDA**, un logiciel libre d'analyse de données qualitatives. « adoq » reprend les initiales d'*analyse de données qualitatives*, QDA dit la même chose en anglais (*qualitative data analysis*), et le logo est un petit poisson dont les écailles sont des lignes de texte surlignées... comme des passages codés.
+Je mets aujourd'hui en ligne **adoq QDA**, un logiciel libre d'analyse de données qualitatives. « adoq » reprend les initiales d'*analyse de données qualitatives*, QDA dit la même chose en anglais (*qualitative data analysis*), et le logo est un petit poisson dont les écailles sont des lignes de texte surlignées comme des passages codés.
 
 ![Le petit poisson qui sert de logo a adoq QAD](https://gregoirelits.eu/files/optimized/logoaqoqqda.png)
 
@@ -63,7 +63,7 @@ adoq QDA pousse l'expérience beaucoup plus loin. Le logiciel (et sa version de 
 
 Ce que j'ai fait, en revanche : définir le format qda.md, décider de ce que l'outil devait faire et surtout de ce qu'il ne devait pas faire, exiger des tests (un fichier ouvert puis enregistré doit rester identique à l'octet près), commander un audit de sécurité, essayer l'outil sur de vrais corpus, et trancher, version après version. Autrement dit, l'expertise ne disparaît pas : elle se déplace de l'écriture du code vers sa spécification et sa vérification. Et cette expertise-là, c'est largement celle du chercheur en méthodes qualitatives, pas celle du développeur.
 
-Faut-il donc toujours apprendre à coder ? Je maintiens que oui... mais peut-être plus tant pour écrire du code (quoique si le logiciel se diffuse, j'imagine mal que le code ne soit pas revu par un humain à un moment) que pour savoir quoi demander et être capable de juger ce qu'on obtient. Je reste aussi conscient d'un petit paradoxe, qui fait écho à ce que j'écrivais sur [l'IA et la dispersion des expertises](https://gregoirelits.eu/fr/2025-06-17-IA-et-dispersion-des-expertises.html) : j'ai utilisé une banque centralisée d'expertise pour construire un outil dont le principe est justement que les données restent chez soi, dans un format que personne ne contrôle. Quant à savoir si ce code vieillira bien... aucune idée, et c'est précisément pour ça que le format, lui, a été pensé pour survivre au logiciel.
+Faut-il donc toujours apprendre à coder ? Je maintiens que oui... mais peut-être plus tant pour écrire du code (quoique si le logiciel se diffuse, j'imagine mal que le code ne soit pas revu par un humain à un moment) que pour savoir quoi demander et être capable de juger ce qu'on obtient. Je reste aussi conscient d'un petit paradoxe, qui fait écho à ce que j'écrivais sur [l'IA et la dispersion des expertises](https://gregoirelits.eu/fr/2025-06-17-IA-et-dispersion-des-expertises.html) : j'ai utilisé une banque centralisée d'expertise pour construire un outil dont le principe est justement que les données restent chez soi, dans un format que personne ne contrôle. Quant à savoir si ce code vieillira bien, aucune idée, et c'est précisément pour ça que le format, lui, a été pensé pour survivre au logiciel.
 
 ## Tout retour est le bienvenu
 
