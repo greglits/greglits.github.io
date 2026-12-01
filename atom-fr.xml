@@ -4,7 +4,7 @@
   <link href="https://gregoirelits.eu/fr/blog.html"/>
   <link rel="self" href="https://gregoirelits.eu/atom-fr.xml"/>
   <id>https://gregoirelits.eu/fr/</id>
-  <updated>2026-12-01T13:54:02.215026+00:00</updated>
+  <updated>2026-12-01T14:32:19.254912+00:00</updated>
   <author><name>Grégoire Lits</name></author>
   <entry>
     <title>adoq QDA : un petit logiciel libre pour apprendre le codage qualitatif (et une expérience avec l&#x27;IA)</title>
@@ -20,6 +20,7 @@
 &lt;p&gt;C&#x27;est un outil conçu d&#x27;abord pour &lt;strong&gt;apprendre&lt;/strong&gt; le codage qualitatif : pour les étudiant·es qui découvrent l&#x27;analyse d&#x27;entretiens ou veulent réaliser un travail ou leur mémoire en analyse qualitative, et pour les enseignant·es qui les accompagnent. C&#x27;est aussi, et je le dis d&#x27;emblée, le résultat d&#x27;une expérimentation sur l&#x27;usage de l&#x27;IA dans la recherche qualitative. J&#x27;y reviens plus bas.&lt;/p&gt;
 
 &lt;ul&gt;
+&lt;li&gt;Le site web d&#x27;adoq QDA : &lt;a href=&quot;https://gregoirelits.eu/fr/adoq-qda.html&quot;&gt;https://gregoirelits.eu/fr/adoq-qda/&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;Le code source de l&#x27;application : &lt;a href=&quot;https://github.com/MiiL-UCLouvain/adoqQDA&quot;&gt;github.com/MiiL-UCLouvain/adoqQDA&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;Le manuel et le téléchargement : &lt;a href=&quot;https://gregoirelits.eu/app/adoq-qda/&quot;&gt;https://gregoirelits.eu/app/adoq-qda/&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;Essayer l&#x27;app en ligne : &lt;a href=&quot;https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html&quot;&gt;https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html&lt;/a&gt;&lt;/li&gt;

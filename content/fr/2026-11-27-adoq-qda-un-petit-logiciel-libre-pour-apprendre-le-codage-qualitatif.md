@@ -20,6 +20,7 @@ Je mets aujourd'hui en ligne **adoq QDA**, un logiciel libre d'analyse de donné
 
 C'est un outil conçu d'abord pour **apprendre** le codage qualitatif : pour les étudiant·es qui découvrent l'analyse d'entretiens ou veulent réaliser un travail ou leur mémoire en analyse qualitative, et pour les enseignant·es qui les accompagnent. C'est aussi, et je le dis d'emblée, le résultat d'une expérimentation sur l'usage de l'IA dans la recherche qualitative. J'y reviens plus bas.
 
+- Le site web d'adoq QDA : [https://gregoirelits.eu/fr/adoq-qda/](https://gregoirelits.eu/fr/adoq-qda.html)
 - Le code source de l'application : [github.com/MiiL-UCLouvain/adoqQDA](https://github.com/MiiL-UCLouvain/adoqQDA)
 - Le manuel et le téléchargement : [https://gregoirelits.eu/app/adoq-qda/](https://gregoirelits.eu/app/adoq-qda/)
 - Essayer l'app en ligne : [https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html](https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html)
