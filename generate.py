@@ -58,7 +58,7 @@ I18N = {
         "og_locale":   "fr_FR",
         "nav": [("recherche.html", "Recherches"), ("publications.html", "Publications"),
                 ("cours.html", "Enseignements"), ("blog.html", "Carnet"),
-                ("press.html", "Presse"), ("about.html", "À propos")],
+                ("press.html", "Presse"), ("about.html", "À propos"), ("adoq-qda.html", "adoq QDA")],
         "months": ["", "janvier", "février", "mars", "avril", "mai", "juin",
                    "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
     },
