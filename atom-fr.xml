@@ -4,7 +4,7 @@
   <link href="https://gregoirelits.eu/fr/blog.html"/>
   <link rel="self" href="https://gregoirelits.eu/atom-fr.xml"/>
   <id>https://gregoirelits.eu/fr/</id>
-  <updated>2026-11-30T07:58:03.867866+00:00</updated>
+  <updated>2026-12-01T09:40:18.972120+00:00</updated>
   <author><name>Grégoire Lits</name></author>
   <entry>
     <title>adoq QDA : un petit logiciel libre pour apprendre le codage qualitatif (et une expérience avec l&#x27;IA)</title>
@@ -67,7 +67,7 @@
 
 &lt;p&gt;adoq QDA pousse l&#x27;expérience beaucoup plus loin. Le logiciel (et sa version de recherche, QDA-md, qui intègre notamment le codage abductif et l&#x27;analyse de la saturation) a été développé en un peu plus d&#x27;un mois, entièrement en dialogue avec un modèle d&#x27;IA, Claude (Opus 5.5 effort modéré). Je n&#x27;ai pas écrit moi-même les lignes de JavaScript (je n&#x27;en serais pas capable actuellement).&lt;/p&gt;
 
-&lt;p&gt;Ce que j&#x27;ai fait, en revanche : définir le format qda.md, décider de ce que l&#x27;outil devait faire et surtout de ce qu&#x27;il ne devait pas faire, exiger des tests (un fichier ouvert puis enregistré doit rester identique à l&#x27;octet près), commander un audit de sécurité, essayer l&#x27;outil sur de vrais corpus, et trancher, version après version. Autrement dit, l&#x27;expertise ne disparaît pas : elle se déplace de l&#x27;écriture du code vers sa spécification et sa vérification. Et cette expertise-là, c&#x27;est largement celle du chercheur en méthodes qualitatives, pas celle du développeur.&lt;/p&gt;
+&lt;p&gt;Ce que j&#x27;ai fait, en revanche : définir le format qda.md, décider de ce que l&#x27;outil devait faire et surtout de ce qu&#x27;il ne devait pas faire, exiger des tests (un fichier ouvert puis enregistré doit rester identique à l&#x27;octet près), commander plusieurs audits de sécurité, essayer l&#x27;outil sur de vrais corpus, et trancher, version après version. &lt;/p&gt;
 
 &lt;p&gt;Faut-il donc toujours apprendre à coder ? Je maintiens que oui... mais peut-être plus tant pour écrire du code (quoique si le logiciel se diffuse, j&#x27;imagine mal que le code ne soit pas revu par un humain à un moment) que pour savoir quoi demander et être capable de juger ce qu&#x27;on obtient. Je reste aussi conscient d&#x27;un petit paradoxe, qui fait écho à ce que j&#x27;écrivais sur &lt;a href=&quot;https://gregoirelits.eu/fr/2025-06-17-IA-et-dispersion-des-expertises.html&quot;&gt;l&#x27;IA et la dispersion des expertises&lt;/a&gt; : j&#x27;ai utilisé une banque centralisée d&#x27;expertise pour construire un outil dont le principe est justement que les données restent chez soi, dans un format que personne ne contrôle. Quant à savoir si ce code vieillira bien, aucune idée, et c&#x27;est précisément pour ça que le format, lui, a été pensé pour survivre au logiciel.&lt;/p&gt;
 
