@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>adoq QDA — logiciel gratuit d'analyse qualitative d'entretiens</title>
+<meta name="description" content="adoq QDA est un logiciel libre et gratuit d'analyse de données qualitatives : codez vos entretiens, construisez votre arbre de codes, comparez deux codeurs. Sans installation, hors ligne, dans le navigateur.">
+<meta name="keywords" content="adoq QDA, logiciel gratuit analyse qualitative, logiciel d'analyse d'entretiens, codage qualitatif, analyse de données qualitatives, CAQDAS gratuit, logiciel libre QDA, analyse thématique, kappa de Cohen, qda.md">
+<meta name="author" content="Grégoire Lits">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.gregoirelits.eu/adoq-qda.html">
+<link rel="alternate" hreflang="fr" href="https://www.gregoirelits.eu/adoq-qda.html">
+<meta name="theme-color" content="#1f5f5b">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -34 140 140'%3E%3Cellipse cx='56' cy='36' rx='50' ry='32' fill='%23E1F5EE' stroke='%230F6E56' stroke-width='5'/%3E%3Cpolygon points='104,36 137,6 137,66' fill='%230F6E56'/%3E%3Ccircle cx='21' cy='27' r='5' fill='%230F6E56'/%3E%3Crect x='34' y='19' width='50' height='9' rx='4.5' fill='%23EF9F27'/%3E%3Crect x='34' y='32' width='58' height='9' rx='4.5' fill='%23378ADD'/%3E%3Crect x='34' y='45' width='42' height='9' rx='4.5' fill='%23D85A30'/%3E%3C/svg%3E">
+
+<!-- Partage sur les réseaux sociaux -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:site_name" content="Grégoire Lits">
+<meta property="og:title" content="adoq QDA — logiciel gratuit d'analyse qualitative d'entretiens">
+<meta property="og:description" content="Codez vos entretiens qualitatifs gratuitement, sans installation et sans envoyer vos données sur internet. Logiciel libre (EUPL-1.2) du MiiL, UCLouvain.">
+<meta property="og:url" content="https://www.gregoirelits.eu/adoq-qda.html">
+<meta property="og:image" content="https://gregoirelits.eu/app/adoq-qda/img/espace-de-travail.png">
+<meta property="og:image:alt" content="Espace de travail d'adoq QDA : documents, entretien codé et arbre de codes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="adoq QDA — logiciel gratuit d'analyse qualitative d'entretiens">
+<meta name="twitter:description" content="Codez vos entretiens qualitatifs gratuitement, sans installation, dans votre navigateur.">
+<meta name="twitter:image" content="https://gregoirelits.eu/app/adoq-qda/img/espace-de-travail.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.gregoirelits.eu/adoq-qda.html#app",
+      "name": "adoq QDA",
+      "alternateName": ["adoq", "adoq QDA — Analyse de données qualitatives"],
+      "description": "Logiciel libre et gratuit d'analyse de données qualitatives pour coder des entretiens, construire un arbre de codes et comparer le codage de deux codeurs. Fonctionne dans le navigateur, hors ligne, sans installation.",
+      "applicationCategory": "EducationalApplication",
+      "applicationSubCategory": "Analyse de données qualitatives (CAQDAS)",
+      "operatingSystem": "Windows, macOS, Linux, ChromeOS (navigateur web)",
+      "softwareVersion": "0.4.3",
+      "datePublished": "2026-11-27",
+      "inLanguage": "fr",
+      "isAccessibleForFree": true,
+      "license": "https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "url": "https://www.gregoirelits.eu/adoq-qda.html",
+      "installUrl": "https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html",
+      "downloadUrl": "https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html",
+      "softwareHelp": { "@type": "CreativeWork", "url": "https://gregoirelits.eu/app/adoq-qda/" },
+      "codeRepository": "https://github.com/MiiL-UCLouvain/adoqQDA",
+      "screenshot": "https://gregoirelits.eu/app/adoq-qda/img/espace-de-travail.png",
+      "featureList": [
+        "Import de retranscriptions d'entretiens et de focus groups",
+        "Codage de segments de texte, plusieurs codes par segment",
+        "Arbre de codes avec définitions, mémos et journal des modifications",
+        "Comparaison de deux codeurs et kappa de Cohen",
+        "Vue enseignant pour suivre un groupe d'étudiant·es",
+        "Exports CSV, matrices documents × codes et livre de codes",
+        "Format de fichier ouvert qda.md"
+      ],
+      "author": { "@id": "https://www.gregoirelits.eu/adoq-qda.html#gl" },
+      "publisher": { "@id": "https://www.gregoirelits.eu/adoq-qda.html#miil" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.gregoirelits.eu/adoq-qda.html#gl",
+      "name": "Grégoire Lits",
+      "url": "https://gregoirelits.eu/fr/index.html",
+      "affiliation": { "@id": "https://www.gregoirelits.eu/adoq-qda.html#miil" }
+    },
+    {
+      "@type": "ResearchOrganization",
+      "@id": "https://www.gregoirelits.eu/adoq-qda.html#miil",
+      "name": "Media Innovation and Intelligibility Lab (MiiL)",
+      "url": "https://uclouvain.be/fr/instituts-recherche/ilc/miil",
+      "parentOrganization": { "@type": "CollegeOrUniversity", "name": "UCLouvain" }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "name": "qda.md : un format ouvert, lisible et pérenne pour les données qualitatives codées",
+      "author": { "@id": "https://www.gregoirelits.eu/adoq-qda.html#gl" },
+      "datePublished": "2026",
+      "isPartOf": "Working paper du MiiL 1",
+      "url": "https://hdl.handle.net/2078.5/282719"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "adoq QDA est-il gratuit ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Oui. adoq QDA est un logiciel libre et gratuit, publié sous licence EUPL-1.2. Il n'y a ni abonnement, ni compte, ni version payante." } },
+        { "@type": "Question", "name": "Faut-il installer adoq QDA ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non. Toute l'application tient dans un seul fichier HTML qui s'ouvre dans un navigateur (Chrome, Edge, Firefox…). On peut la tester en ligne ou télécharger le fichier et l'utiliser hors ligne." } },
+        { "@type": "Question", "name": "Mes entretiens sont-ils envoyés sur internet ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non. adoq QDA fonctionne entièrement dans votre navigateur et n'envoie aucune donnée sur internet. Le projet est enregistré dans un fichier .qda.md sur votre ordinateur." } },
+        { "@type": "Question", "name": "Peut-on coder à deux avec adoq QDA ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Oui. Deux codeur·euses peuvent coder le même corpus, fusionner leurs fichiers, mesurer leur accord avec le kappa de Cohen et construire un codage de consensus." } },
+        { "@type": "Question", "name": "À qui s'adresse adoq QDA ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Aux étudiant·es qui apprennent l'analyse qualitative ou préparent un mémoire avec des entretiens, et aux enseignant·es de méthodes qualitatives. Il n'est pas conçu pour les grands projets d'équipes de recherche professionnelles." } }
+        ,{ "@type": "Question", "name": "adoq QDA est-il stable ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "C'est un prototype : des bugs peuvent encore survenir, pensez à enregistrer et sauvegarder votre projet. Il est assez stable pour des projets étudiants, mais n'est pas destiné à des projets de recherche professionnels de grande ampleur." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --teal:#1f5f5b;       /* bandeau du manuel */
+  --teal-deep:#174845;
+  --green:#0F6E56;      /* contour du poisson */
+  --mint:#E1F5EE;       /* corps du poisson */
+  --orange:#EF9F27;
+  --blue:#378ADD;
+  --coral:#D85A30;
+  --ink:#343131;        /* menu du manuel */
+  --text:#404040;
+  --muted:#6b6b6b;
+  --line:#e1e4e5;
+  --bg:#ffffff;
+  --bg-soft:#f3f6f6;
+  --radius:10px;
+  --max:1080px;
+  --font:"Lato","Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);font-size:17px;line-height:1.6;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;height:auto}
+a{color:var(--green)}
+a:hover{color:var(--teal-deep)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:10}
+
+/* En-tête */
+.top{background:var(--teal);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 0 rgba(0,0,0,.15)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:20px;white-space:nowrap}
+.brand:hover{color:#fff}
+.brand .tile{background:#fff;border-radius:7px;padding:4px 6px;display:flex}
+.brand .tile svg{width:42px;height:22px}
+.brand small{font-weight:700;font-size:15px;opacity:.85}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;align-items:center}
+.nav a{color:#fff;text-decoration:none;font-size:15px;padding:6px 10px;border-radius:6px;opacity:.92}
+.nav a:hover{background:rgba(255,255,255,.12);opacity:1}
+.nav a.cta{background:var(--orange);color:#2b1a00;font-weight:700;opacity:1}
+.nav a.cta:hover{background:#f4b04a}
+
+/* Accroche */
+.hero{background:var(--teal);padding:46px 0 52px;color:#fff}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.15;margin:0 0 6px;font-weight:800;letter-spacing:-.01em}
+.hero .kicker{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#bfe6d9;margin:0 0 10px}
+.hero .lead{font-size:19px;margin:16px 0 22px;color:#eef7f4}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .08s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--orange);color:#2b1a00}
+.btn-primary:hover{background:#f4b04a;color:#2b1a00}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.chips{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:4px 11px;border-radius:999px;font-size:14px}
+.shot{background:#fff;border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.22);padding:8px;margin:0}
+.shot img{display:block;border-radius:6px;width:100%}
+.shot figcaption{color:var(--muted);font-size:13px;padding:6px 4px 0;text-align:center}
+
+/* Sections */
+section{padding:56px 0}
+section.alt{background:var(--bg-soft)}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.2;color:var(--ink);margin:0 0 10px}
+h3{font-size:19px;color:var(--ink);margin:0 0 6px}
+.intro{max-width:760px;color:var(--text);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 18px;border-top:5px solid var(--green)}
+.card p{margin:0;font-size:16px}
+.card:nth-child(3n+1){border-top-color:var(--orange)}
+.card:nth-child(3n+2){border-top-color:var(--blue)}
+.card:nth-child(3n){border-top-color:var(--coral)}
+.who{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px 28px}
+.who li{padding-left:30px;position:relative}
+.who li::before{content:"";position:absolute;left:0;top:.45em;width:18px;height:9px;border-radius:5px;background:var(--orange)}
+.who li:nth-child(2)::before{background:var(--blue)}
+.who li:nth-child(3)::before{background:var(--coral)}
+.who li:nth-child(4)::before{background:var(--green)}
+.note{background:#e7f2fa;border-left:5px solid #6ab0de;padding:16px 18px;border-radius:0 var(--radius) var(--radius) 0;margin-top:28px;font-size:16px}
+.note strong:first-child{display:block;color:#2a6496;margin-bottom:4px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+pre{white-space:pre-wrap;background:#fbfbfb;border:1px solid var(--line);border-radius:var(--radius);padding:16px;overflow-x:auto;font-size:14px;line-height:1.5;margin:0;color:#333}
+pre .k{color:var(--green);font-weight:700}
+pre .c{color:var(--coral)}
+.links{list-style:none;padding:0;margin:16px 0 0}
+.links li{border-bottom:1px solid var(--line);padding:12px 0}
+.links li:last-child{border-bottom:0}
+.links a{font-weight:700;text-decoration:none}
+.links a:hover{text-decoration:underline}
+.links span{display:block;font-size:15px;color:var(--muted)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:relative}
+.steps li::before{content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:10px}
+.steps p{margin:0;font-size:16px}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--ink);padding:14px 0;list-style:none;position:relative;padding-right:28px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:10px;font-size:22px;color:var(--green)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px}
+.cite{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:0 0 14px;font-size:16px}
+.cite p{margin:0}
+.cite .lab{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;margin-bottom:6px}
+
+/* Pied de page */
+footer{background:var(--ink);color:#d9d9d9;padding:36px 0;font-size:15px}
+footer a{color:#fff}
+.foot{display:flex;flex-wrap:wrap;gap:24px 40px;justify-content:space-between;align-items:flex-start}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot li{margin:4px 0}
+.foot .back{display:inline-block;margin-top:10px;font-weight:700}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero{background:var(--teal)}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .grid,.steps{grid-template-columns:1fr 1fr}
+  .nav a:not(.cta):not(.keep){display:none}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .grid,.steps,.who{grid-template-columns:1fr}
+  section{padding:42px 0}
+  .hero{padding:32px 0 30px}
+  .btn{flex:1 1 100%;justify-content:center}
+  .brand small{display:none}
+  .nav a.keep{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="adoq QDA, haut de page">
+      <span class="tile"><svg viewBox="0 0 140 72" aria-hidden="true"><ellipse cx="56" cy="36" rx="50" ry="32" fill="#E1F5EE" stroke="#0F6E56" stroke-width="4"/><polygon points="104,36 137,8 137,64" fill="#0F6E56"/><circle cx="21" cy="27" r="4.5" fill="#0F6E56"/><rect x="34" y="20" width="50" height="8" rx="4" fill="#EF9F27"/><rect x="34" y="33" width="58" height="8" rx="4" fill="#378ADD"/><rect x="34" y="46" width="42" height="8" rx="4" fill="#D85A30"/></svg></span>
+      <span>adoq <small>QDA</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#fonctions">Fonctions</a>
+      <a href="#format">Format ouvert</a>
+      <a href="#faq">FAQ</a>
+      <a class="keep" href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">Essayer en ligne</a>
+      <a class="cta" href="https://gregoirelits.eu/app/adoq-qda/">Télécharger</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Analyse de données qualitatives</p>
+        <h1>adoq QDA, le logiciel gratuit pour analyser vos entretiens qualitatifs</h1>
+        <p class="lead">Importez vos retranscriptions, surlignez des passages, attribuez-leur des codes et organisez-les en arbre. adoq QDA est un logiciel libre de codage qualitatif pensé pour apprendre et enseigner l'analyse d'entretiens. Il s'ouvre dans le navigateur, sans installation ni compte.</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="https://gregoirelits.eu/app/adoq-qda/">⬇ Télécharger adoq QDA</a>
+          <a class="btn btn-ghost" href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">▶ Essayer en ligne</a>
+        </div>
+        <ul class="chips" aria-label="En bref">
+          <li>Gratuit</li><li>Logiciel libre EUPL-1.2</li><li>Sans installation</li><li>Fonctionne hors ligne</li><li>Aucune donnée envoyée</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="https://gregoirelits.eu/app/adoq-qda/img/espace-de-travail.png" alt="Capture d'écran d'adoq QDA : liste des entretiens, entretien en cours de codage avec passages surlignés, et arbre de codes" width="1200" height="760" fetchpriority="high">
+        <figcaption>L'espace de travail : documents, entretien codé, arbre de codes.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Un logiciel de codage qualitatif pour les étudiant·es et leurs enseignant·es</h2>
+      <p class="intro">adoq QDA réunit les gestes de base de l'analyse qualitative assistée par ordinateur dans un outil volontairement simple, qui se prend en main en quelques minutes. Il peut vous aider si vous…</p>
+      <ul class="who">
+        <li>découvrez l'analyse qualitative et voulez apprendre à <strong>coder des entretiens</strong> sans acheter de licence ;</li>
+        <li>préparez un <strong>mémoire</strong> avec une dizaine ou une trentaine d'entretiens ;</li>
+        <li>devez <strong>coder à deux</strong>, mesurer votre accord et construire un codage de consensus ;</li>
+        <li>enseignez les méthodes qualitatives et voulez <strong>suivre le travail d'un groupe</strong>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt" id="fonctions">
+    <div class="wrap">
+      <h2>Ce que fait adoq QDA</h2>
+      <p class="intro">Toutes les étapes d'une analyse thématique d'entretiens ou de focus groups, de l'import des retranscriptions à l'export des résultats.</p>
+      <div class="grid">
+        <article class="card"><h3>Importer des entretiens</h3><p>Importez vos retranscriptions. Questions et réponses sont distinguées, chaque locuteur reçoit un pseudo et des caractéristiques (âge, genre, profession…).</p></article>
+        <article class="card"><h3>Coder des segments</h3><p>Surlignez un passage et attribuez-lui un code. Un même segment peut recevoir plusieurs codes.</p></article>
+        <article class="card"><h3>Construire l'arbre de codes</h3><p>Créez, déplacez et fusionnez des codes, avec leur définition et leurs mémos. Un journal garde la trace de chaque modification et de son motif.</p></article>
+        <article class="card"><h3>Coder à plusieurs</h3><p>Comparez le codage de deux codeur·euses, calculez le kappa de Cohen et construisez un codage de consensus.</p></article>
+        <article class="card"><h3>Vue enseignant</h3><p>Rassemblez les projets d'un groupe d'étudiant·es pour suivre leur progression et comparer leurs grilles d'analyse.</p></article>
+        <article class="card"><h3>Exporter les résultats</h3><p>Livre de codes, segments codés en CSV, matrices documents × codes et locuteurs × codes, prêtes pour un tableur ou un logiciel de statistiques.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="prototype">
+    <div class="wrap">
+      <h2>Un prototype, assez stable pour les projets étudiants</h2>
+      <div class="split">
+        <div>
+          <p>adoq QDA est encore un <strong>prototype</strong>. Il est testé à chaque version, mais des bugs peuvent encore survenir : enregistrez régulièrement votre projet et gardez une copie de sauvegarde de votre fichier.</p>
+          <p>Il est <strong>assez stable pour des projets étudiants</strong> : travaux pratiques, cours de méthodes qualitatives, mémoires avec quelques dizaines d'entretiens. Il n'est en revanche <strong>pas destiné à des projets de recherche professionnels de grande ampleur</strong>, qui demandent aussi des fonctions qu'il laisse volontairement de côté : travail simultané sur un même projet, gestion des droits d'accès, codage de sons et de vidéos, requêtes avancées.</p>
+          <p>Vos retours aident à le rendre plus solide : signalez un problème ou proposez une amélioration sur <a href="https://github.com/MiiL-UCLouvain/adoqQDA/issues">GitHub</a>.</p>
+        </div>
+        <div class="note" style="margin-top:0">
+          <strong>Qui développe adoq QDA ?</strong>
+          adoq QDA est développé par <a href="https://gregoirelits.eu/fr/index.html">Grégoire Lits</a>, professeur de sociologie des médias numériques, au sein du <a href="https://uclouvain.be/fr/instituts-recherche/ilc/miil">Media Innovation and Intelligibility Lab (MiiL)</a> de l'UCLouvain. Il est publié sous licence libre EUPL-1.2.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="donnees" class="alt">
+    <div class="wrap split">
+      <div>
+        <h2>Vos données restent sur votre ordinateur</h2>
+        <p>Toute l'application tient dans <strong>un seul fichier HTML</strong>. Elle fonctionne dans Chrome, Edge ou Firefox, sous Windows, macOS ou Linux, et continue de fonctionner sans connexion.</p>
+        <p>adoq QDA <strong>n'envoie aucune donnée sur internet</strong> : pas de serveur, pas de compte, pas de suivi. Votre projet est un fichier que vous enregistrez, copiez, sauvegardez et pouvez rendre à votre enseignant·e. C'est un point important pour des entretiens qui contiennent souvent des informations personnelles.</p>
+        <p><a href="https://gregoirelits.eu/app/adoq-qda/">Télécharger adoq QDA →</a> · <a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">ou l'essayer en ligne</a></p>
+      </div>
+      <div id="format">
+        <h2>Un format ouvert : qda.md</h2>
+        <p>Un projet adoq QDA est un simple fichier texte Markdown, lisible dans n'importe quel éditeur. Le codage n'est pas enfermé dans une boîte noire : on voit exactement ce qui a été codé, et le fichier restera lisible dans vingt ans.</p>
+<pre aria-label="Extrait d'un fichier qda.md"><span class="k">### E01-004</span>
+locuteur:: Marie
+
+Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
+
+<span class="c">&gt; [!codage]-
+&gt; - #defiance-medias @gl : « à la solde des politiques »</span></pre>
+        <p style="font-size:14px;color:var(--muted);margin-top:8px">Un paragraphe codé : identifiant stable, locuteur, texte, puis la ligne de codage (codes, codeur, citation exacte).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ressources">
+    <div class="wrap">
+      <h2>Logiciel libre : code source, spécification et articles</h2>
+      <p class="intro">adoq QDA et le format qda.md sont développés au <a href="https://uclouvain.be/fr/instituts-recherche/ilc/miil">Media Innovation and Intelligibility Lab (MiiL)</a> de l'UCLouvain et publiés sous licence libre EUPL-1.2.</p>
+      <div class="split">
+        <div>
+          <h3>Le logiciel</h3>
+          <ul class="links">
+            <li><a href="https://github.com/MiiL-UCLouvain/adoqQDA">github.com/MiiL-UCLouvain/adoqQDA</a><span>Code source de l'application, versions publiées, signalement de bugs et suggestions</span></li>
+            <li><a href="https://gregoirelits.eu/app/adoq-qda/">Télécharger adoq QDA et lire le manuel</a><span>Téléchargement, installation, prise en main en dix minutes, préparation des retranscriptions, fonctions, FAQ</span></li>
+            <li><a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">Essayer adoq QDA 0.4.3 en ligne</a><span>L'application complète, directement dans le navigateur</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Le format qda.md</h3>
+          <ul class="links">
+            <li><a href="https://github.com/MiiL-UCLouvain/qdamd-format">github.com/MiiL-UCLouvain/qdamd-format</a><span>Spécification du format, exemples et outils de vérification</span></li>
+            <li><a href="https://research.dial.uclouvain.be/entities/publication/ab759ebd-3933-452c-b110-52ad3aa04089">Spécification complète du format (DIAL, UCLouvain)</a><span>Document de référence de la version 1</span></li>
+            <li><a href="https://hdl.handle.net/2078.5/282719">Working paper : pourquoi un format ouvert ?</a><span>qda.md : un format ouvert, lisible et pérenne pour les données qualitatives codées</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="commencer">
+    <div class="wrap">
+      <h2>Commencer en trois étapes</h2>
+      <ol class="steps">
+        <li><h3>Télécharger l'application</h3><p><a href="https://gregoirelits.eu/app/adoq-qda/">Téléchargez adoq QDA</a> depuis le manuel, ou <a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">essayez-le en ligne</a>. Il n'y a rien à installer : un double-clic l'ouvre dans le navigateur.</p></li>
+        <li><h3>Essayer le projet d'exemple</h3><p>Suivez la <a href="https://gregoirelits.eu/app/adoq-qda/demarrer/prise-en-main.html">prise en main rapide</a> : dix minutes pour découvrir le codage.</p></li>
+        <li><h3>Importer vos entretiens</h3><p><a href="https://gregoirelits.eu/app/adoq-qda/demarrer/preparer-retranscription.html">Préparez vos retranscriptions</a>, importez-les et commencez votre propre analyse.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Questions fréquentes</h2>
+      <details><summary>adoq QDA est-il gratuit ?</summary><p>Oui. adoq QDA est un logiciel libre et gratuit, publié sous licence EUPL-1.2. Il n'y a ni abonnement, ni compte, ni version payante.</p></details>
+      <details><summary>Faut-il installer adoq QDA ?</summary><p>Non. Toute l'application tient dans un seul fichier HTML qui s'ouvre dans un navigateur (Chrome, Edge, Firefox…). On peut la tester en ligne ou enregistrer le fichier et l'utiliser hors ligne.</p></details>
+      <details><summary>Mes entretiens sont-ils envoyés sur internet ?</summary><p>Non. adoq QDA fonctionne entièrement dans votre navigateur et n'envoie aucune donnée sur internet. Le projet est enregistré dans un fichier <code>.qda.md</code> sur votre ordinateur.</p></details>
+      <details><summary>Peut-on coder à deux ?</summary><p>Oui. Deux codeur·euses peuvent coder le même corpus, fusionner leurs fichiers, mesurer leur accord avec le kappa de Cohen et construire un codage de consensus.</p></details>
+      <details><summary>À qui s'adresse adoq QDA ?</summary><p>Aux étudiant·es qui apprennent l'analyse qualitative ou préparent un mémoire avec des entretiens, et aux enseignant·es de méthodes qualitatives. Il n'est pas conçu pour les grands projets d'équipes de recherche professionnelles.</p></details>
+      <details><summary>adoq QDA est-il stable ?</summary><p>C'est un prototype : des bugs peuvent encore survenir, pensez à enregistrer et sauvegarder votre projet. Il est assez stable pour des projets étudiants, mais n'est pas destiné à des projets de recherche professionnels de grande ampleur.</p></details>
+      <details><summary>Comment signaler un problème ou proposer une amélioration ?</summary><p>Ouvrez une <a href="https://github.com/MiiL-UCLouvain/adoqQDA/issues">issue sur GitHub</a> ou écrivez à l'auteur via <a href="https://gregoirelits.eu/fr/index.html">son site</a>.</p></details>
+    </div>
+  </section>
+
+  <section class="alt" id="citer">
+    <div class="wrap">
+      <h2>Citer adoq QDA et le format qda.md</h2>
+      <div class="cite"><p class="lab">Le logiciel</p><p>Lits, G. (2026). <em>adoq QDA</em> (version 0.4.3) [logiciel]. Media Innovation and Intelligibility Lab (MiiL), UCLouvain. <a href="https://github.com/MiiL-UCLouvain/adoqQDA">https://github.com/MiiL-UCLouvain/adoqQDA</a></p></div>
+      <div class="cite"><p class="lab">Le format</p><p>Lits, G. (2026). <em>qda.md : un format ouvert, lisible et pérenne pour les données qualitatives codées</em> (Working paper du MiiL 1). <a href="https://hdl.handle.net/2078.5/282719">https://hdl.handle.net/2078.5/282719</a></p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <strong style="color:#fff">adoq QDA</strong> — Analyse de données qualitatives<br>
+      Développé par <a href="https://gregoirelits.eu/fr/index.html">Grégoire Lits</a>, <a href="https://uclouvain.be/fr/instituts-recherche/ilc/miil">MiiL</a>, UCLouvain · licence EUPL-1.2<br>
+      <a class="back" href="https://gregoirelits.eu/fr/index.html">← Retour au site de Grégoire Lits</a>
+    </div>
+    <ul aria-label="Liens">
+      <li><a href="https://gregoirelits.eu/app/adoq-qda/">Télécharger et manuel</a></li>
+      <li><a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">Essayer en ligne</a></li>
+      <li><a href="https://github.com/MiiL-UCLouvain/adoqQDA">Code source</a></li>
+      <li><a href="https://github.com/MiiL-UCLouvain/qdamd-format">Format qda.md</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
