@@ -39,16 +39,16 @@
       "description": "Logiciel libre et gratuit d'analyse de données qualitatives pour coder des entretiens, construire un arbre de codes et comparer le codage de deux codeurs. Fonctionne dans le navigateur, hors ligne, sans installation.",
       "applicationCategory": "EducationalApplication",
       "applicationSubCategory": "Analyse de données qualitatives (CAQDAS)",
-      "operatingSystem": "Windows, macOS, Linux, ChromeOS (navigateur web)",
-      "softwareVersion": "0.4.3",
-      "datePublished": "2026-11-27",
+      "operatingSystem": "Windows, macOS, Linux, ChromeOS (navigateur web ; Chrome ou Edge recommandés)",
+      "softwareVersion": "0.5",
+      "datePublished": "2026-12-02",
       "inLanguage": "fr",
       "isAccessibleForFree": true,
       "license": "https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
       "url": "https://www.gregoirelits.eu/adoq-qda.html",
-      "installUrl": "https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html",
-      "downloadUrl": "https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html",
+      "installUrl": "https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html",
+      "downloadUrl": "https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html",
       "softwareHelp": { "@type": "CreativeWork", "url": "https://gregoirelits.eu/app/adoq-qda/" },
       "codeRepository": "https://github.com/MiiL-UCLouvain/adoqQDA",
       "screenshot": "https://gregoirelits.eu/app/adoq-qda/img/espace-de-travail.png",
@@ -59,6 +59,7 @@
         "Comparaison de deux codeurs et kappa de Cohen",
         "Vue enseignant pour suivre un groupe d'étudiant·es",
         "Exports CSV, matrices documents × codes et livre de codes",
+        "Export des entretiens codés vers Word (codes en commentaires) et en page web",
         "Format de fichier ouvert qda.md"
       ],
       "author": { "@id": "https://www.gregoirelits.eu/adoq-qda.html#gl" },
@@ -92,7 +93,7 @@
         { "@type": "Question", "name": "adoq QDA est-il gratuit ?",
           "acceptedAnswer": { "@type": "Answer", "text": "Oui. adoq QDA est un logiciel libre et gratuit, publié sous licence EUPL-1.2. Il n'y a ni abonnement, ni compte, ni version payante." } },
         { "@type": "Question", "name": "Faut-il installer adoq QDA ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Non. Toute l'application tient dans un seul fichier HTML qui s'ouvre dans un navigateur (Chrome, Edge, Firefox…). On peut la tester en ligne ou télécharger le fichier et l'utiliser hors ligne." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "Non. Toute l'application tient dans un seul fichier HTML qui s'ouvre dans un navigateur (Chrome, Edge, Firefox…). Chrome ou Edge sont recommandés. On peut la tester en ligne ou télécharger le fichier et l'utiliser hors ligne." } },
         { "@type": "Question", "name": "Mes entretiens sont-ils envoyés sur internet ?",
           "acceptedAnswer": { "@type": "Answer", "text": "Non. adoq QDA fonctionne entièrement dans votre navigateur et n'envoie aucune donnée sur internet. Le projet est enregistré dans un fichier .qda.md sur votre ordinateur." } },
         { "@type": "Question", "name": "Peut-on coder à deux avec adoq QDA ?",
@@ -164,6 +165,12 @@ a:hover{color:var(--teal-deep)}
 .btn-primary:hover{background:#f4b04a;color:#2b1a00}
 .btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
 .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.new{margin:18px 0 0;font-size:15px;color:#eef7f4}
+.new span{background:var(--orange);color:#2b1a00;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:4px;margin-right:6px}
+.new a{color:#fff}
+.versions{list-style:none;padding:0;margin:10px 0 0}
+.versions li{padding:6px 0;border-bottom:1px solid var(--line)}
+.versions li:last-child{border-bottom:0}
 .chips{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .chips li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:4px 11px;border-radius:999px;font-size:14px}
 .shot{background:#fff;border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.22);padding:8px;margin:0}
@@ -255,7 +262,7 @@ footer a{color:#fff}
       <a href="#format">Format ouvert</a>
 	  <a href="https://gregoirelits.eu/app/adoq-qda/">Manuel</a>
       <a href="#faq">FAQ</a>
-      <a class="keep" href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">Essayer en ligne</a>
+      <a class="keep" href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html">Essayer en ligne</a>
       <a class="cta" href="https://gregoirelits.eu/app/adoq-qda/">Télécharger</a>
     </nav>
   </div>
@@ -270,8 +277,9 @@ footer a{color:#fff}
         <p class="lead">Importez vos retranscriptions, surlignez des passages, attribuez-leur des codes et organisez-les en arbre. adoq QDA est un logiciel libre de codage qualitatif pensé pour apprendre et enseigner l'analyse d'entretiens. Il s'ouvre dans le navigateur, sans installation ni compte.</p>
         <div class="btns">
           <a class="btn btn-primary" href="https://gregoirelits.eu/app/adoq-qda/">⬇ Télécharger adoq QDA</a>
-          <a class="btn btn-ghost" href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">▶ Essayer en ligne</a>
+          <a class="btn btn-ghost" href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html">▶ Essayer en ligne</a>
         </div>
+        <p class="new"><span>Nouveau</span> Version 0.5 : exportez vos entretiens codés vers Word ou en page web. <a href="#versions">Voir les nouveautés</a></p>
         <ul class="chips" aria-label="En bref">
           <li>Gratuit</li><li>Logiciel libre EUPL-1.2</li><li>Sans installation</li><li>Fonctionne hors ligne</li><li>Aucune donnée envoyée</li>
         </ul>
@@ -306,7 +314,7 @@ footer a{color:#fff}
         <article class="card"><h3>Construire l'arbre de codes</h3><p>Créez, déplacez et fusionnez des codes, avec leur définition et leurs mémos. Un journal garde la trace de chaque modification et de son motif.</p></article>
         <article class="card"><h3>Coder à plusieurs</h3><p>Comparez le codage de deux codeur·euses, calculez le kappa de Cohen et construisez un codage de consensus.</p></article>
         <article class="card"><h3>Vue enseignant</h3><p>Rassemblez les projets d'un groupe d'étudiant·es pour suivre leur progression et comparer leurs grilles d'analyse.</p></article>
-        <article class="card"><h3>Exporter les résultats</h3><p>Livre de codes, segments codés en CSV, matrices documents × codes et locuteurs × codes, prêtes pour un tableur ou un logiciel de statistiques.</p></article>
+        <article class="card"><h3>Exporter les résultats</h3><p>Livre de codes, segments codés en CSV, matrices documents × codes et locuteurs × codes. <strong>Nouveau :</strong> entretiens codés en Word (codes en commentaires dans la marge) ou en page web (codes en couleur, filtres, vue par code, tableau de synthèse, impression).</p></article>
       </div>
     </div>
   </section>
@@ -332,9 +340,9 @@ footer a{color:#fff}
     <div class="wrap split">
       <div>
         <h2>Vos données restent sur votre ordinateur</h2>
-        <p>Toute l'application tient dans <strong>un seul fichier HTML</strong>. Elle fonctionne dans Chrome, Edge ou Firefox, sous Windows, macOS ou Linux, et continue de fonctionner sans connexion.</p>
+        <p>Toute l'application tient dans <strong>un seul fichier HTML</strong>. Elle fonctionne dans un navigateur récent (Chrome ou Edge recommandés), sous Windows, macOS ou Linux, et continue de fonctionner sans connexion.</p>
         <p>adoq QDA <strong>n'envoie aucune donnée sur internet</strong> : pas de serveur, pas de compte, pas de suivi. Votre projet est un fichier que vous enregistrez, copiez, sauvegardez et pouvez rendre à votre enseignant·e. C'est un point important pour des entretiens qui contiennent souvent des informations personnelles.</p>
-        <p><a href="https://gregoirelits.eu/app/adoq-qda/">Télécharger adoq QDA →</a> · <a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">ou l'essayer en ligne</a></p>
+        <p><a href="https://gregoirelits.eu/app/adoq-qda/">Télécharger adoq QDA →</a> · <a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html">ou l'essayer en ligne</a></p>
       </div>
       <div id="format">
         <h2>Un format ouvert : qda.md</h2>
@@ -361,7 +369,7 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
           <ul class="links">
             <li><a href="https://github.com/MiiL-UCLouvain/adoqQDA">github.com/MiiL-UCLouvain/adoqQDA</a><span>Code source de l'application, versions publiées, signalement de bugs et suggestions</span></li>
             <li><a href="https://gregoirelits.eu/app/adoq-qda/">Télécharger adoq QDA et lire le manuel</a><span>Téléchargement, installation, prise en main en dix minutes, préparation des retranscriptions, fonctions, FAQ</span></li>
-            <li><a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">Essayer adoq QDA 0.4.3 en ligne</a><span>L'application complète, directement dans le navigateur</span></li>
+            <li><a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html">Essayer adoq QDA 0.5 en ligne</a><span>L'application complète, directement dans le navigateur</span></li>
           </ul>
         </div>
         <div>
@@ -380,10 +388,37 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
     <div class="wrap">
       <h2>Commencer en trois étapes</h2>
       <ol class="steps">
-        <li><h3>Télécharger l'application</h3><p><a href="https://gregoirelits.eu/app/adoq-qda/">Téléchargez adoq QDA</a> depuis le manuel, ou <a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">essayez-le en ligne</a>. Il n'y a rien à installer : un double-clic l'ouvre dans le navigateur.</p></li>
+        <li><h3>Télécharger l'application</h3><p><a href="https://gregoirelits.eu/app/adoq-qda/">Téléchargez adoq QDA</a> depuis le manuel, ou <a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html">essayez-le en ligne</a>. Il n'y a rien à installer : un double-clic l'ouvre dans le navigateur.</p></li>
         <li><h3>Essayer le projet d'exemple</h3><p>Suivez la <a href="https://gregoirelits.eu/app/adoq-qda/demarrer/prise-en-main.html">prise en main rapide</a> : dix minutes pour découvrir le codage.</p></li>
         <li><h3>Importer vos entretiens</h3><p><a href="https://gregoirelits.eu/app/adoq-qda/demarrer/preparer-retranscription.html">Préparez vos retranscriptions</a>, importez-les et commencez votre propre analyse.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section class="alt" id="versions">
+    <div class="wrap split">
+      <div>
+        <h2>Nouveautés de la version 0.5</h2>
+        <p style="color:var(--muted);margin-top:0">Publiée le 2 décembre 2026 · <a href="https://github.com/MiiL-UCLouvain/adoqQDA/blob/main/CHANGELOG.md">journal complet des versions</a></p>
+        <h3>Nouveau</h3>
+        <p><strong>Export des entretiens vers Word ou en page web</strong> (menu Exporter). Dans Word, chaque codage devient un commentaire dans la marge. La page web affiche les codes en couleur, avec des filtres, une vue par code, un tableau de synthèse et une mise en page pour l'impression.</p>
+        <h3>Corrigé</h3>
+        <ul>
+          <li>Les projets sont désormais enregistrés avec l'en-tête <code>format: qda.md 1</code>, comme le prévoit la spécification qda.md. L'ancien en-tête <code>qda-format: 1</code> reste lu.</li>
+          <li>Les espaces multiples et insécables sont ramenés à une seule espace dans le texte et dans les citations, pour que les citations soient toujours retrouvées.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="note" style="margin-top:0">
+          <strong>Compatibilité : tout le groupe en 0.5</strong>
+          Les versions 0.4 à 0.4.3 ne reconnaissent pas le nouvel en-tête des projets enregistrés par la 0.5. Si vous travaillez à plusieurs, ou si vous rendez votre projet à un·e enseignant·e, tout le monde doit utiliser la version 0.5.
+        </div>
+        <h3 style="margin-top:26px">Anciennes versions</h3>
+        <p style="margin:0;font-size:16px">Pour rouvrir un projet avec la version qui l'a créé. Préférez la dernière version pour tout nouveau travail.</p>
+        <ul class="versions">
+          <li><a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">adoq QDA 0.4.3</a> — 27 novembre 2026</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -391,11 +426,12 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
     <div class="wrap">
       <h2>Questions fréquentes</h2>
       <details><summary>adoq QDA est-il gratuit ?</summary><p>Oui. adoq QDA est un logiciel libre et gratuit, publié sous licence EUPL-1.2. Il n'y a ni abonnement, ni compte, ni version payante.</p></details>
-      <details><summary>Faut-il installer adoq QDA ?</summary><p>Non. Toute l'application tient dans un seul fichier HTML qui s'ouvre dans un navigateur (Chrome, Edge, Firefox…). On peut la tester en ligne ou enregistrer le fichier et l'utiliser hors ligne.</p></details>
+      <details><summary>Faut-il installer adoq QDA ?</summary><p>Non. Toute l'application tient dans un seul fichier HTML qui s'ouvre dans un navigateur ; Chrome ou Edge sont recommandés. On peut la tester en ligne ou enregistrer le fichier et l'utiliser hors ligne.</p></details>
       <details><summary>Mes entretiens sont-ils envoyés sur internet ?</summary><p>Non. adoq QDA fonctionne entièrement dans votre navigateur et n'envoie aucune donnée sur internet. Le projet est enregistré dans un fichier <code>.qda.md</code> sur votre ordinateur.</p></details>
       <details><summary>Peut-on coder à deux ?</summary><p>Oui. Deux codeur·euses peuvent coder le même corpus, fusionner leurs fichiers, mesurer leur accord avec le kappa de Cohen et construire un codage de consensus.</p></details>
       <details><summary>À qui s'adresse adoq QDA ?</summary><p>Aux étudiant·es qui apprennent l'analyse qualitative ou préparent un mémoire avec des entretiens, et aux enseignant·es de méthodes qualitatives. Il n'est pas conçu pour les grands projets d'équipes de recherche professionnelles.</p></details>
       <details><summary>adoq QDA est-il stable ?</summary><p>C'est un prototype : des bugs peuvent encore survenir, pensez à enregistrer et sauvegarder votre projet. Il est assez stable pour des projets étudiants, mais n'est pas destiné à des projets de recherche professionnels de grande ampleur.</p></details>
+      <details><summary>Un projet créé avec la 0.5 s'ouvre-t-il dans une version plus ancienne ?</summary><p>Non : les versions 0.4 à 0.4.3 ne reconnaissent pas l'en-tête des projets enregistrés par la 0.5. Si vous travaillez en groupe, tout le monde doit passer à la 0.5. Les projets créés avec une version plus ancienne s'ouvrent sans problème dans la 0.5.</p></details>
       <details><summary>Comment signaler un problème ou proposer une amélioration ?</summary><p>Ouvrez une <a href="https://github.com/MiiL-UCLouvain/adoqQDA/issues">issue sur GitHub</a> ou écrivez à l'auteur via <a href="https://gregoirelits.eu/fr/index.html">son site</a>.</p></details>
     </div>
   </section>
@@ -403,7 +439,7 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
   <section class="alt" id="citer">
     <div class="wrap">
       <h2>Citer adoq QDA et le format qda.md</h2>
-      <div class="cite"><p class="lab">Le logiciel</p><p>Lits, G. (2026). <em>adoq QDA</em> (version 0.4.3) [logiciel]. Media Innovation and Intelligibility Lab (MiiL), UCLouvain. <a href="https://github.com/MiiL-UCLouvain/adoqQDA">https://github.com/MiiL-UCLouvain/adoqQDA</a></p></div>
+      <div class="cite"><p class="lab">Le logiciel</p><p>Lits, G. (2026). <em>adoq QDA</em> (version 0.5) [logiciel]. Media Innovation and Intelligibility Lab (MiiL), UCLouvain. <a href="https://github.com/MiiL-UCLouvain/adoqQDA">https://github.com/MiiL-UCLouvain/adoqQDA</a></p></div>
       <div class="cite"><p class="lab">Le format</p><p>Lits, G. (2026). <em>qda.md : un format ouvert, lisible et pérenne pour les données qualitatives codées</em> (Working paper du MiiL 1). <a href="https://hdl.handle.net/2078.5/282719">https://hdl.handle.net/2078.5/282719</a></p></div>
     </div>
   </section>
@@ -414,12 +450,12 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
     <div>
       <strong style="color:#fff">adoq QDA</strong> — Analyse de données qualitatives<br>
       Développé par <a href="https://gregoirelits.eu/fr/index.html">Grégoire Lits</a>, <a href="https://uclouvain.be/fr/instituts-recherche/ilc/miil">MiiL</a>, UCLouvain · licence EUPL-1.2<br>
-      Version actuelle : adoq QDA 0.4.3 (version alpha, dernière mise à jour : le 27 novembre 2026)<br>
+      Version actuelle : adoq QDA 0.5 (version alpha, dernière mise à jour : le 2 décembre 2026) · <a href="#versions">anciennes versions</a><br>
 	  <a class="back" href="https://gregoirelits.eu/fr/index.html">← Retour au site de Grégoire Lits</a>
     </div>
     <ul aria-label="Liens">
       <li><a href="https://gregoirelits.eu/app/adoq-qda/">Télécharger et manuel</a></li>
-      <li><a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.4.3.html">Essayer en ligne</a></li>
+      <li><a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html">Essayer en ligne</a></li>
       <li><a href="https://github.com/MiiL-UCLouvain/adoqQDA">Code source</a></li>
       <li><a href="https://github.com/MiiL-UCLouvain/qdamd-format">Format qda.md</a></li>
     </ul>
