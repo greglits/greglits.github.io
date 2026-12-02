@@ -1,4 +1,4 @@
-# Manuel d’adoq QDA 0.4.3
+# Manuel d’adoq QDA 0.5
 
 
 
@@ -14,7 +14,7 @@ _Version Markdown complète du manuel. La version en ligne contient les mêmes p
 
 Toute l’application tient dans **un seul fichier HTML**. Il n’y a rien à installer : un double-clic l’ouvre dans le navigateur, elle fonctionne hors ligne et **aucune donnée n’est envoyée sur internet**.
 
-[⬇ Télécharger adoq QDA 0.4.3](adoq-QDA-0.4.3.html)
+[⬇ Télécharger adoq QDA 0.5](adoq-QDA-0.5.html)
 
 ![Espace de travail d’adoq QDA](img/espace-de-travail.png)
 
@@ -46,7 +46,7 @@ adoq QDA est créé par **Grégoire Lits**, chercheur au **Media Innovation and 
 2. Prise en main rapide avec le projet d’exemple — dix minutes.
 3. Préparer vos retranscriptions avant de les importer.
 
-> **Version** — Ce manuel décrit la version **0.4.3** (novembre 2026). Depuis la 0.4, adoq QDA adopte le **format qda.md** (version 1), commun avec QDA-md. Jusqu’à la version 0.2.2, adoq QDA s’appelait **QDA-md Étude** ; les projets créés avant la 0.4 sont convertis à l’ouverture (voir Le fichier projet). C’est la version pédagogique de QDA-md, un outil de codage qualitatif pour la recherche.
+> **Version** — Ce manuel décrit la version **0.5** (décembre 2026). Depuis la 0.4, adoq QDA adopte le **format qda.md** (version 1), commun avec QDA-md. Jusqu’à la version 0.2.2, adoq QDA s’appelait **QDA-md Étude** ; les projets créés avant la 0.4 sont convertis à l’ouverture (voir Le fichier projet). C’est la version pédagogique de QDA-md, un outil de codage qualitatif pour la recherche.
 
 
 ---
@@ -56,7 +56,7 @@ adoq QDA est créé par **Grégoire Lits**, chercheur au **Media Innovation and 
 
 ### Télécharger
 
-Téléchargez le fichier [`adoq-QDA-0.4.3.html`](adoq-QDA-0.4.3.html) (le numéro de version fait partie du nom) et rangez-le dans un dossier de votre ordinateur, par exemple le dossier de votre mémoire. **C’est tout** : il n’y a ni programme à installer, ni compte à créer, ni connexion nécessaire.
+Téléchargez le fichier [`adoq-QDA-0.5.html`](adoq-QDA-0.5.html) (le numéro de version fait partie du nom) et rangez-le dans un dossier de votre ordinateur, par exemple le dossier de votre mémoire. **C’est tout** : il n’y a ni programme à installer, ni compte à créer, ni connexion nécessaire.
 
 Pour ouvrir l’application, **double-cliquez sur le fichier** : il s’ouvre dans votre navigateur.
 
@@ -361,12 +361,27 @@ Double-cliquez sur un code (ou ≡) : tous les passages qui le portent s’affic
 
 | Export | Contenu | Pour quoi faire |
 |---|---|---|
+| Entretiens en Word ou en page web | un ou plusieurs entretiens avec leurs codages, en `.docx` ou en `.html` (voir ci-dessous) | lire, annoter, imprimer, joindre à un mémoire, montrer le codage |
 | Enregistrer une copie du projet | le fichier `.qda.md` complet | sauvegarder, rendre son travail, transmettre à un·e collègue |
 | Projet en dossier (`.zip`) | le même projet en dossier : `arbre.md` et un fichier par entretien dans `donnees/` | travailler dans QDA-md ou Obsidian, archiver un entretien par fichier |
 | Livre de codes (`.md`) | l’arbre, les définitions et les mémos, avec le nombre de codages | annexe d’un mémoire |
 | Segments codés (`.csv`) | une ligne par code appliqué : document et son code, fiche, paragraphe, variables Iramuteq, locuteur et ses caractéristiques, code, codeur, citation | analyses dans un tableur, R ou SPSS |
 | Matrice documents × codes (`.csv`) | nombre de codages par entretien et par code | comparer les entretiens |
 | Matrice locuteurs × codes (`.csv`) | nombre de paragraphes de chaque locuteur portant chaque code, avec ses caractéristiques | focus groups, croisements par âge ou genre |
+
+### Exporter des entretiens en Word ou en page web
+
+**Exporter › Entretiens en Word ou en page web…** produit un document lisible sans adoq QDA, à partir du document affiché, de tout le projet ou des documents que vous choisissez.
+
+![Fenêtre d’export en Word ou en page web](img/export-word.png)
+
+**Word (.docx).** Le texte de l’entretien, paragraphe par paragraphe, avec la fiche et les locuteurs en tableau. **Chaque codage devient un commentaire dans la marge**, posé sur le passage codé, avec le codeur comme auteur. Les passages qui se chevauchent restent lisibles, chacun avec son commentaire. Les mémos de paragraphe peuvent devenir des commentaires, ou être écrits dans le texte. En annexe, une liste des codes utilisés reprend leurs définitions et le nombre de codages. Pratique pour relire un entretien sur papier, l’annoter ou le joindre à un mémoire.
+
+**Page web (.html).** Un fichier qui s’ouvre dans n’importe quel navigateur, sans adoq QDA ni connexion. Les passages codés sont soulignés ou surlignés en couleur, un code par couleur, avec les étiquettes des codes à droite. On peut ensuite y masquer des codes, changer leurs couleurs, filtrer par codeur·euse, cliquer sur un code pour ne garder que ses passages, ou passer à une vue d’ensemble (tableau documents × codes). La page s’imprime avec ses couleurs.
+
+Les options permettent de choisir les codeur·euses, d’exporter le texte seul (sans codage), de masquer les questions, les identifiants ou les noms des locuteurs. Avec plusieurs documents, on obtient un seul fichier ou un fichier par document dans une archive `.zip`. Vos choix sont mémorisés pour le prochain export.
+
+L’export ne modifie pas le projet, et il se fait dans le navigateur : rien n’est envoyé. Le même export existe sous forme d’un petit outil séparé, *qda.md → Word*, pour les projets de QDA-md.
 
 Les fichiers CSV utilisent le point-virgule comme séparateur et s’ouvrent directement dans Excel ou LibreOffice. Une cellule qui commence par `=`, `+`, `-` ou `@` est précédée d’une apostrophe, pour qu’un tableur ne la prenne pas pour une formule.
 
@@ -446,7 +461,7 @@ Pour chaque étudiant·e : la part des réponses codées, le nombre de codages e
 
 Un projet est un **simple fichier texte** au format Markdown. On peut l’ouvrir dans le Bloc-notes, TextEdit, VS Code ou Obsidian pour voir comment le codage est noté. L’application le relit et l’écrit ; un humain peut le lire, et même le corriger à la main.
 
-Le format s’appelle **qda.md**, version 1 : sa version est indiquée en tête du fichier (`qda-format: 1`). Il est commun à adoq QDA et à **QDA-md**, la version de recherche : un projet passe de l’un à l’autre sans conversion.
+Le format s’appelle **qda.md**, version 1 : sa version est indiquée en tête du fichier (`format: qda.md 1`). Il est commun à adoq QDA et à **QDA-md**, la version de recherche : un projet passe de l’un à l’autre sans conversion.
 
 ### Pourquoi un format ouvert ?
 
@@ -465,7 +480,7 @@ Le format est présenté en détail, avec ses raisons et ses limites, dans le do
 
 ```markdown
 ---
-qda-format: 1
+format: qda.md 1
 id: memoire-info-2026
 titre: Mémoire — rapport à l’information
 ---
@@ -503,6 +518,7 @@ Ils sont à la solde des politiciens, c’est évident.
 - **Le texte des entretiens n’est jamais modifié** par le codage. Chaque codage cite le passage codé ; `[2]` désigne la deuxième occurrence d’une même citation ; `(paragraphe entier)` code tout le paragraphe.
 - **Chaque document a un code** (`E01`, `FG1`), modifiable dans **ⓘ Fiche**, et **chaque paragraphe un identifiant stable** (`E01-002`). Renommer un document ou un locuteur ne change pas ces identifiants : un lien Obsidian comme `[[mon-projet.qda#E01-002]]` reste valable.
 - **Chaque code a un identifiant** (`#mefiance`) qui ne change pas quand on le renomme. Sous la ligne du code peuvent venir des champs, comme son origine (`origine:: inductif` ou `origine:: deductif`, et `theorie::`), puis sa définition (lignes `>`).
+- Les espaces multiples, insécables ou les tabulations du texte sont ramenés à **une espace simple**, dès l’import et à l’ouverture d’un fichier retouché à la main. Une citation se retrouve ainsi toujours dans le texte, même copiée depuis un traitement de texte.
 - Chaque paragraphe tient sur **une seule ligne**. Une ligne qui pourrait être lue comme autre chose que du texte (elle commence par `-`, `#`, `1.`…) est précédée d’une barre oblique inverse `\`, retirée à la lecture.
 - D’autres sections apparaissent au besoin : `# Mémos des codes`, `# Décisions de consensus`, `# Journal de l'arbre de codes`. Un paragraphe peut aussi porter un mémo (`> [!memo]-`), affiché sous son texte.
 - Une citation qui ne se retrouve plus dans le texte est signalée **⚠** mais jamais perdue ; une ligne illisible est conservée telle quelle. Ce que le logiciel ne connaît pas (un champ, un encadré, une section ajoutés par QDA-md ou à la main) est **recopié à l’identique**.

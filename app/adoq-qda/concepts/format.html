@@ -148,6 +148,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="../fonctions/extraits-exports.html#le-menu-exporter">Le menu Exporter</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="../fonctions/extraits-exports.html#exporter-des-entretiens-en-word-ou-en-page-web">Exporter des entretiens en Word ou en page web</a>
+    </li>
     </ul>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../fonctions/a-plusieurs.html">Travailler à plusieurs</a>
@@ -249,7 +251,7 @@
               
                 <h1 id="le-fichier-projet-qdamd">Le fichier projet <code>.qda.md</code><a class="headerlink" href="#le-fichier-projet-qdamd" title="Permanent link">¶</a></h1>
 <p>Un projet est un <strong>simple fichier texte</strong> au format Markdown. On peut l’ouvrir dans le Bloc-notes, TextEdit, VS Code ou Obsidian pour voir comment le codage est noté. L’application le relit et l’écrit ; un humain peut le lire, et même le corriger à la main.</p>
-<p>Le format s’appelle <strong>qda.md</strong>, version 1 : sa version est indiquée en tête du fichier (<code>qda-format: 1</code>). Il est commun à adoq QDA et à <strong>QDA-md</strong>, la version de recherche : un projet passe de l’un à l’autre sans conversion.</p>
+<p>Le format s’appelle <strong>qda.md</strong>, version 1 : sa version est indiquée en tête du fichier (<code>format: qda.md 1</code>). Il est commun à adoq QDA et à <strong>QDA-md</strong>, la version de recherche : un projet passe de l’un à l’autre sans conversion.</p>
 <h2 id="pourquoi-un-format-ouvert">Pourquoi un format ouvert ?<a class="headerlink" href="#pourquoi-un-format-ouvert" title="Permanent link">¶</a></h2>
 <p>Les logiciels d’analyse qualitative enferment souvent le travail de codage dans des fichiers que seul le logiciel sait lire. Si le logiciel change, devient payant ou disparaît, le codage devient difficile à relire, à partager ou à archiver. Le format qda.md propose une autre voie : un projet de codage écrit en <strong>Markdown</strong>, c’est-à-dire en texte brut.</p>
 <ul>
@@ -263,7 +265,7 @@
 <p>Le format est présenté en détail, avec ses raisons et ses limites, dans le document de travail de <a href="../a-propos.html#citer-adoq-qda-et-le-format-qdamd">Lits (2026)</a>. Sa spécification est publiée sur <a href="https://github.com/MiiL-UCLouvain/qdamd-format">github.com/MiiL-UCLouvain/qdamd-format</a>.</p>
 <h2 id="a-quoi-ressemble-un-projet">À quoi ressemble un projet<a class="headerlink" href="#a-quoi-ressemble-un-projet" title="Permanent link">¶</a></h2>
 <pre><code class="language-markdown">---
-qda-format: 1
+format: qda.md 1
 id: memoire-info-2026
 titre: Mémoire — rapport à l’information
 ---
@@ -300,6 +302,7 @@ Ils sont à la solde des politiciens, c’est évident.
 <li><strong>Le texte des entretiens n’est jamais modifié</strong> par le codage. Chaque codage cite le passage codé ; <code>[2]</code> désigne la deuxième occurrence d’une même citation ; <code>(paragraphe entier)</code> code tout le paragraphe.</li>
 <li><strong>Chaque document a un code</strong> (<code>E01</code>, <code>FG1</code>), modifiable dans <strong>ⓘ Fiche</strong>, et <strong>chaque paragraphe un identifiant stable</strong> (<code>E01-002</code>). Renommer un document ou un locuteur ne change pas ces identifiants : un lien Obsidian comme <code>[[mon-projet.qda#E01-002]]</code> reste valable.</li>
 <li><strong>Chaque code a un identifiant</strong> (<code>#mefiance</code>) qui ne change pas quand on le renomme. Sous la ligne du code peuvent venir des champs, comme son origine (<code>origine:: inductif</code> ou <code>origine:: deductif</code>, et <code>theorie::</code>), puis sa définition (lignes <code>&gt;</code>).</li>
+<li>Les espaces multiples, insécables ou les tabulations du texte sont ramenés à <strong>une espace simple</strong>, dès l’import et à l’ouverture d’un fichier retouché à la main. Une citation se retrouve ainsi toujours dans le texte, même copiée depuis un traitement de texte.</li>
 <li>Chaque paragraphe tient sur <strong>une seule ligne</strong>. Une ligne qui pourrait être lue comme autre chose que du texte (elle commence par <code>-</code>, <code>#</code>, <code>1.</code>…) est précédée d’une barre oblique inverse <code>\</code>, retirée à la lecture.</li>
 <li>D’autres sections apparaissent au besoin : <code># Mémos des codes</code>, <code># Décisions de consensus</code>, <code># Journal de l'arbre de codes</code>. Un paragraphe peut aussi porter un mémo (<code>&gt; [!memo]-</code>), affiché sous son texte.</li>
 <li>Une citation qui ne se retrouve plus dans le texte est signalée <strong>⚠</strong> mais jamais perdue ; une ligne illisible est conservée telle quelle. Ce que le logiciel ne connaît pas (un champ, un encadré, une section ajoutés par QDA-md ou à la main) est <strong>recopié à l’identique</strong>.</li>
@@ -354,7 +357,7 @@ Ils sont à la solde des politiciens, c’est évident.
 
   <div role="contentinfo">
     <!-- Copyright etc -->
-      <p>adoq QDA 0.4.3 — Grégoire Lits, MiiL, UCLouvain — licence EUPL-1.2</p>
+      <p>adoq QDA 0.5 — Grégoire Lits, MiiL, UCLouvain — licence EUPL-1.2</p>
   </div>
 
   Générée avec <a href="https://www.mkdocs.org/">MkDocs</a> avec un <a href="https://github.com/readthedocs/sphinx_rtd_theme">thème</a> fourni par <a href="https://readthedocs.org">Read the Docs</a>.
