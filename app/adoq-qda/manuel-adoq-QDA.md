@@ -1,4 +1,4 @@
-# Manuel d’adoq QDA 0.5
+# Manuel d’adoq QDA 0.5.1
 
 
 
@@ -14,7 +14,7 @@ _Version Markdown complète du manuel. La version en ligne contient les mêmes p
 
 Toute l’application tient dans **un seul fichier HTML**. Il n’y a rien à installer : un double-clic l’ouvre dans le navigateur, elle fonctionne hors ligne et **aucune donnée n’est envoyée sur internet**.
 
-[⬇ Télécharger adoq QDA 0.5](adoq-QDA-0.5.html)
+[⬇ Télécharger adoq QDA 0.5.1](adoq-QDA-0.5.1.html)
 
 ![Espace de travail d’adoq QDA](img/espace-de-travail.png)
 
@@ -46,7 +46,7 @@ adoq QDA est créé par **Grégoire Lits**, chercheur au **Media Innovation and 
 2. Prise en main rapide avec le projet d’exemple — dix minutes.
 3. Préparer vos retranscriptions avant de les importer.
 
-> **Version** — Ce manuel décrit la version **0.5** (décembre 2026). Depuis la 0.4, adoq QDA adopte le **format qda.md** (version 1), commun avec QDA-md. Jusqu’à la version 0.2.2, adoq QDA s’appelait **QDA-md Étude** ; les projets créés avant la 0.4 sont convertis à l’ouverture (voir Le fichier projet). C’est la version pédagogique de QDA-md, un outil de codage qualitatif pour la recherche.
+> **Version** — Ce manuel décrit la version **0.5.1** (décembre 2026). Depuis la 0.4, adoq QDA adopte le **format qda.md** (version 1), commun avec QDA-md. Jusqu’à la version 0.2.2, adoq QDA s’appelait **QDA-md Étude** ; les projets créés avant la 0.4 sont convertis à l’ouverture (voir Le fichier projet). C’est la version pédagogique de QDA-md, un outil de codage qualitatif pour la recherche.
 
 
 ---
@@ -56,7 +56,7 @@ adoq QDA est créé par **Grégoire Lits**, chercheur au **Media Innovation and 
 
 ### Télécharger
 
-Téléchargez le fichier [`adoq-QDA-0.5.html`](adoq-QDA-0.5.html) (le numéro de version fait partie du nom) et rangez-le dans un dossier de votre ordinateur, par exemple le dossier de votre mémoire. **C’est tout** : il n’y a ni programme à installer, ni compte à créer, ni connexion nécessaire.
+Téléchargez le fichier [`adoq-QDA-0.5.1.html`](adoq-QDA-0.5.1.html) (le numéro de version fait partie du nom) et rangez-le dans un dossier de votre ordinateur, par exemple le dossier de votre mémoire. **C’est tout** : il n’y a ni programme à installer, ni compte à créer, ni connexion nécessaire.
 
 Pour ouvrir l’application, **double-cliquez sur le fichier** : il s’ouvre dans votre navigateur.
 
@@ -241,6 +241,16 @@ Un aperçu indique ce qui sera ajouté : documents, codes, codages. Rien n’est
 
 Les projets de l’ancien format QDA-md (0.9) sont convertis au passage. Les notes placées sous les codes de leur arbre deviennent des mémos de codes.
 
+### Importer un projet d’un autre logiciel
+
+> **Pour utilisateurs et utilisatrices averti·es** — adoq QDA ne lit pas directement les projets d’autres logiciels. L’onglet **Autres logiciels** de la fenêtre **＋ Importer** explique la marche à suivre.
+
+Les projets de **NVivo, MAXQDA, ATLAS.ti** (exportés au format d’échange REFI-QDA, `.qdpx`), de **LibreQDA** ou de **Taguette** passent d’abord par un petit convertisseur, à télécharger dans le [dossier des outils du format qda.md sur GitHub](https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools/). Ces convertisseurs s’utilisent hors du navigateur et demandent Python 3.
+
+Chaque convertisseur produit un projet au format qda.md (`.qda.md`). Ouvrez-le avec **Ouvrir**, ou ajoutez-le à votre projet avec l’onglet **Projet QDA-md** (voir ci-dessus). Lisez le rapport de conversion avant de travailler sur le projet converti, et gardez le projet d’origine.
+
+![Onglet Autres logiciels de la fenêtre Importer](img/autres-logiciels.png)
+
 
 ---
 
@@ -368,6 +378,20 @@ Double-cliquez sur un code (ou ≡) : tous les passages qui le portent s’affic
 | Segments codés (`.csv`) | une ligne par code appliqué : document et son code, fiche, paragraphe, variables Iramuteq, locuteur et ses caractéristiques, code, codeur, citation | analyses dans un tableur, R ou SPSS |
 | Matrice documents × codes (`.csv`) | nombre de codages par entretien et par code | comparer les entretiens |
 | Matrice locuteurs × codes (`.csv`) | nombre de paragraphes de chaque locuteur portant chaque code, avec ses caractéristiques | focus groups, croisements par âge ou genre |
+| Vers REFI-QDA (NVivo, MAXQDA, ATLAS.ti) | une fenêtre d’explication : la conversion se fait avec un outil externe (voir ci-dessous) | poursuivre l’analyse dans un logiciel professionnel |
+
+### Exporter vers NVivo, MAXQDA ou ATLAS.ti (REFI-QDA)
+
+> **Pour utilisateurs et utilisatrices averti·es** — Cette conversion ne se fait pas dans adoq QDA. L’entrée **Vers REFI-QDA** du menu Exporter ouvre seulement une fenêtre d’explication.
+
+Le format d’échange **REFI-QDA** (`.qdpx`) est lu par NVivo, MAXQDA, ATLAS.ti et QualCoder. Pour y passer :
+
+1. enregistrez votre projet (fichier `.qda.md`) ;
+2. téléchargez le convertisseur **qdamd-refi** dans le [dossier des outils du format qda.md sur GitHub](https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools/). Il demande Python 3 (3.8 ou plus récent) et propose un lanceur pour Windows, macOS et Linux ;
+3. déposez votre `.qda.md` sur le lanceur : il produit un projet `.qdpx` et un livre de codes `.qdc` ;
+4. lisez le rapport de conversion, qui signale ce qui n’a pas d’équivalent dans REFI-QDA, puis importez le `.qdpx` dans l’autre logiciel.
+
+Gardez toujours votre projet d’origine : une conversion entre logiciels peut perdre ou transformer des informations.
 
 ### Exporter des entretiens en Word ou en page web
 

@@ -114,6 +114,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#importer-un-projet-qda-md">Importer un projet QDA-md</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="#importer-un-projet-dun-autre-logiciel">Importer un projet d’un autre logiciel</a>
+    </li>
     </ul>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="coder.html">Coder</a>
@@ -147,6 +149,8 @@
     <li class="toctree-l2"><a class="reference internal" href="extraits-exports.html#extraits-dun-code">Extraits d’un code</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="extraits-exports.html#le-menu-exporter">Le menu Exporter</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="extraits-exports.html#exporter-vers-nvivo-maxqda-ou-atlasti-refi-qda">Exporter vers NVivo, MAXQDA ou ATLAS.ti (REFI-QDA)</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="extraits-exports.html#exporter-des-entretiens-en-word-ou-en-page-web">Exporter des entretiens en Word ou en page web</a>
     </li>
@@ -279,6 +283,14 @@
 </ul>
 <p>Un aperçu indique ce qui sera ajouté : documents, codes, codages. Rien n’est effacé dans votre projet : un entretien déjà présent reçoit seulement les codages qui lui manquent, et un code déjà présent garde sa définition. L’import est noté dans le journal de l’arbre de codes.</p>
 <p>Les projets de l’ancien format QDA-md (0.9) sont convertis au passage. Les notes placées sous les codes de leur arbre deviennent des mémos de codes.</p>
+<h2 id="importer-un-projet-dun-autre-logiciel">Importer un projet d’un autre logiciel<a class="headerlink" href="#importer-un-projet-dun-autre-logiciel" title="Permanent link">¶</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Pour utilisateurs et utilisatrices averti·es</p>
+<p>adoq QDA ne lit pas directement les projets d’autres logiciels. L’onglet <strong>Autres logiciels</strong> de la fenêtre <strong>＋ Importer</strong> explique la marche à suivre.</p>
+</div>
+<p>Les projets de <strong>NVivo, MAXQDA, ATLAS.ti</strong> (exportés au format d’échange REFI-QDA, <code>.qdpx</code>), de <strong>LibreQDA</strong> ou de <strong>Taguette</strong> passent d’abord par un petit convertisseur, à télécharger dans le <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools/">dossier des outils du format qda.md sur GitHub</a>. Ces convertisseurs s’utilisent hors du navigateur et demandent Python 3.</p>
+<p>Chaque convertisseur produit un projet au format qda.md (<code>.qda.md</code>). Ouvrez-le avec <strong>Ouvrir</strong>, ou ajoutez-le à votre projet avec l’onglet <strong>Projet QDA-md</strong> (voir ci-dessus). Lisez le rapport de conversion avant de travailler sur le projet converti, et gardez le projet d’origine.</p>
+<p><img alt="Onglet Autres logiciels de la fenêtre Importer" src="../img/autres-logiciels.png" /></p>
               
             </div>
           </div><footer>
@@ -291,7 +303,7 @@
 
   <div role="contentinfo">
     <!-- Copyright etc -->
-      <p>adoq QDA 0.5 — Grégoire Lits, MiiL, UCLouvain — licence EUPL-1.2</p>
+      <p>adoq QDA 0.5.1 — Grégoire Lits, MiiL, UCLouvain — licence EUPL-1.2</p>
   </div>
 
   Générée avec <a href="https://www.mkdocs.org/">MkDocs</a> avec un <a href="https://github.com/readthedocs/sphinx_rtd_theme">thème</a> fourni par <a href="https://readthedocs.org">Read the Docs</a>.

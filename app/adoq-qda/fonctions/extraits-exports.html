@@ -114,6 +114,8 @@
     </li>
     <li class="toctree-l2"><a class="reference internal" href="importer.html#importer-un-projet-qda-md">Importer un projet QDA-md</a>
     </li>
+    <li class="toctree-l2"><a class="reference internal" href="importer.html#importer-un-projet-dun-autre-logiciel">Importer un projet d’un autre logiciel</a>
+    </li>
     </ul>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="coder.html">Coder</a>
@@ -147,6 +149,8 @@
     <li class="toctree-l2"><a class="reference internal" href="#extraits-dun-code">Extraits d’un code</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#le-menu-exporter">Le menu Exporter</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#exporter-vers-nvivo-maxqda-ou-atlasti-refi-qda">Exporter vers NVivo, MAXQDA ou ATLAS.ti (REFI-QDA)</a>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#exporter-des-entretiens-en-word-ou-en-page-web">Exporter des entretiens en Word ou en page web</a>
     </li>
@@ -299,8 +303,26 @@
 <td>nombre de paragraphes de chaque locuteur portant chaque code, avec ses caractéristiques</td>
 <td>focus groups, croisements par âge ou genre</td>
 </tr>
+<tr>
+<td>Vers REFI-QDA (NVivo, MAXQDA, ATLAS.ti)</td>
+<td>une fenêtre d’explication : la conversion se fait avec un outil externe (voir ci-dessous)</td>
+<td>poursuivre l’analyse dans un logiciel professionnel</td>
+</tr>
 </tbody>
 </table>
+<h2 id="exporter-vers-nvivo-maxqda-ou-atlasti-refi-qda">Exporter vers NVivo, MAXQDA ou ATLAS.ti (REFI-QDA)<a class="headerlink" href="#exporter-vers-nvivo-maxqda-ou-atlasti-refi-qda" title="Permanent link">¶</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Pour utilisateurs et utilisatrices averti·es</p>
+<p>Cette conversion ne se fait pas dans adoq QDA. L’entrée <strong>Vers REFI-QDA</strong> du menu Exporter ouvre seulement une fenêtre d’explication.</p>
+</div>
+<p>Le format d’échange <strong>REFI-QDA</strong> (<code>.qdpx</code>) est lu par NVivo, MAXQDA, ATLAS.ti et QualCoder. Pour y passer :</p>
+<ol>
+<li>enregistrez votre projet (fichier <code>.qda.md</code>) ;</li>
+<li>téléchargez le convertisseur <strong>qdamd-refi</strong> dans le <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools/">dossier des outils du format qda.md sur GitHub</a>. Il demande Python 3 (3.8 ou plus récent) et propose un lanceur pour Windows, macOS et Linux ;</li>
+<li>déposez votre <code>.qda.md</code> sur le lanceur : il produit un projet <code>.qdpx</code> et un livre de codes <code>.qdc</code> ;</li>
+<li>lisez le rapport de conversion, qui signale ce qui n’a pas d’équivalent dans REFI-QDA, puis importez le <code>.qdpx</code> dans l’autre logiciel.</li>
+</ol>
+<p>Gardez toujours votre projet d’origine : une conversion entre logiciels peut perdre ou transformer des informations.</p>
 <h2 id="exporter-des-entretiens-en-word-ou-en-page-web">Exporter des entretiens en Word ou en page web<a class="headerlink" href="#exporter-des-entretiens-en-word-ou-en-page-web" title="Permanent link">¶</a></h2>
 <p><strong>Exporter › Entretiens en Word ou en page web…</strong> produit un document lisible sans adoq QDA, à partir du document affiché, de tout le projet ou des documents que vous choisissez.</p>
 <p><img alt="Fenêtre d’export en Word ou en page web" src="../img/export-word.png" /></p>
@@ -321,7 +343,7 @@
 
   <div role="contentinfo">
     <!-- Copyright etc -->
-      <p>adoq QDA 0.5 — Grégoire Lits, MiiL, UCLouvain — licence EUPL-1.2</p>
+      <p>adoq QDA 0.5.1 — Grégoire Lits, MiiL, UCLouvain — licence EUPL-1.2</p>
   </div>
 
   Générée avec <a href="https://www.mkdocs.org/">MkDocs</a> avec un <a href="https://github.com/readthedocs/sphinx_rtd_theme">thème</a> fourni par <a href="https://readthedocs.org">Read the Docs</a>.
