@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>adoq QDA — logiciel libre et gratuit d'analyse qualitative d'entretiens, format ouvert qda.md</title>
 <meta name="description" content="adoq QDA est un logiciel libre et gratuit d'analyse de données qualitatives : codez vos entretiens dans le navigateur, sans installation. Vos projets sont enregistrés au format ouvert qda.md, lisible dans tout éditeur de texte. Import Iramuteq, REFI-QDA, LibreQDA ; export Word, HTML, CSV, REFI-QDA.">
-<meta name="keywords" content="adoq QDA, logiciel gratuit analyse qualitative, logiciel d'analyse d'entretiens, codage qualitatif, analyse de données qualitatives, CAQDAS gratuit, logiciel libre QDA, qda.md, format ouvert, Markdown, Obsidian, REFI-QDA, qdpx, Iramuteq, LibreQDA, Taguette, kappa de Cohen">
+<meta name="keywords" content="adoq QDA, logiciel gratuit analyse qualitative, logiciel d'analyse d'entretiens, codage qualitatif, analyse de données qualitatives, CAQDAS gratuit, logiciel libre QDA, qda.md, format ouvert, Markdown, Obsidian, REFI-QDA, qdpx, Iramuteq, LibreQDA, kappa de Cohen">
 <meta name="author" content="Grégoire Lits">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.gregoirelits.eu/adoq-qda.html">
@@ -410,7 +410,7 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques. Et puis c
           <thead><tr><th>Famille de formats</th><th>Lisible sans le logiciel</th><th>Modifiable à la main</th><th>Archivage</th></tr></thead>
           <tbody>
             <tr><td>Fichiers de projet propriétaires<small>NVivo, ATLAS.ti, MAXQDA</small></td><td class="no">non</td><td class="no">non</td><td>déconseillé par les entrepôts</td></tr>
-            <tr><td>Bases de données SQLite<small>Taguette, QualCoder</small></td><td>avec un outil SQL</td><td>difficilement</td><td>format ouvert, schéma propre à chaque logiciel</td></tr>
+            <tr><td>Bases de données SQLite<small>QualCoder, LibreQDA</small></td><td>avec un outil SQL</td><td>difficilement</td><td>format ouvert, schéma propre à chaque logiciel</td></tr>
             <tr><td>Standard d'échange REFI-QDA<small>.qdpx, export de la plupart des logiciels</small></td><td>XML, peu lisible</td><td class="no">non</td><td class="yes">recommandé</td></tr>
             <tr class="us"><td><b>qda.md</b><small>adoq QDA, QDA-md</small></td><td class="yes">oui, texte brut</td><td class="yes">oui</td><td>texte brut autodocumenté</td></tr>
           </tbody>
@@ -443,7 +443,7 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques. Et puis c
             <tr><td>Corpus Iramuteq<small>.txt aux lignes étoilées <code>**** *ID_1373 *age_jeune</code></small></td><td>Dans adoq QDA. Chaque réponse devient un paragraphe, et ses variables sont gardées.</td></tr>
             <tr><td>Projets QDA-md</td><td>Dans adoq QDA (version de recherche, même format).</td></tr>
             <tr><td>REFI-QDA<small>projet .qdpx, livre de codes .qdc</small></td><td><span class="tag">Nouveau</span> Outil <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">qdamd-refi</a> : un projet exporté de NVivo, MAXQDA, ATLAS.ti ou d'un autre logiciel compatible devient un projet qda.md.</td></tr>
-            <tr><td><a href="https://www.libreqda.org/">LibreQDA</a> / Taguette<small>export SQLite du projet</small></td><td><span class="tag">Nouveau</span> Outil <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">exportlibreqda</a> : textes, arbre de codes et codages sont repris ; pour un corpus Iramuteq, le texte est recalé sur le .txt d'origine.</td></tr>
+            <tr><td><a href="https://www.libreqda.org/">LibreQDA</a><small>export SQLite du projet</small></td><td><span class="tag">Nouveau</span> Outil <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">exportlibreqda</a> : textes, arbre de codes et codages sont repris ; pour un corpus Iramuteq, le texte est recalé sur le .txt d'origine.</td></tr>
           </tbody>
         </table>
       </div>
@@ -517,7 +517,7 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques. Et puis c
         <h3>Nouveau : passerelles vers d'autres logiciels</h3>
         <ul>
           <li><strong>Exporter › Vers REFI-QDA (NVivo, MAXQDA, ATLAS.ti)</strong> explique, étape par étape, comment convertir votre projet avec l'outil <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">qdamd-refi</a>.</li>
-          <li><strong>Importer › Autres logiciels</strong> fait de même pour les projets REFI-QDA (<code>.qdpx</code>), <a href="https://www.libreqda.org/">LibreQDA</a> et Taguette, puis indique comment ouvrir le projet converti.</li>
+          <li><strong>Importer › Autres logiciels</strong> fait de même pour les projets REFI-QDA (<code>.qdpx</code>) et <a href="https://www.libreqda.org/">LibreQDA</a>, puis indique comment ouvrir le projet converti.</li>
         </ul>
         <p style="font-size:16px">Ces passerelles s'adressent aux utilisateurs et utilisatrices averti·es. La conversion se fait hors d'adoq QDA, avec des outils libres à télécharger, et ne modifie pas votre projet d'origine.</p>
         <h3>Corrigé</h3>
