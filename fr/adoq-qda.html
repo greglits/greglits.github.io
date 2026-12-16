@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>adoq QDA — logiciel gratuit d'analyse qualitative d'entretiens</title>
-<meta name="description" content="adoq QDA est un logiciel libre et gratuit d'analyse de données qualitatives : codez vos entretiens, construisez votre arbre de codes, comparez deux codeurs. Sans installation, hors ligne, dans le navigateur.">
-<meta name="keywords" content="adoq QDA, logiciel gratuit analyse qualitative, logiciel d'analyse d'entretiens, codage qualitatif, analyse de données qualitatives, CAQDAS gratuit, logiciel libre QDA, analyse thématique, kappa de Cohen, qda.md">
+<title>adoq QDA — logiciel libre et gratuit d'analyse qualitative d'entretiens, format ouvert qda.md</title>
+<meta name="description" content="adoq QDA est un logiciel libre et gratuit d'analyse de données qualitatives : codez vos entretiens dans le navigateur, sans installation. Vos projets sont enregistrés au format ouvert qda.md, lisible dans tout éditeur de texte. Import Iramuteq, REFI-QDA, LibreQDA ; export Word, HTML, CSV, REFI-QDA.">
+<meta name="keywords" content="adoq QDA, logiciel gratuit analyse qualitative, logiciel d'analyse d'entretiens, codage qualitatif, analyse de données qualitatives, CAQDAS gratuit, logiciel libre QDA, qda.md, format ouvert, Markdown, Obsidian, REFI-QDA, qdpx, Iramuteq, LibreQDA, Taguette, kappa de Cohen">
 <meta name="author" content="Grégoire Lits">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.gregoirelits.eu/adoq-qda.html">
@@ -17,14 +17,14 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_BE">
 <meta property="og:site_name" content="Grégoire Lits">
-<meta property="og:title" content="adoq QDA — logiciel gratuit d'analyse qualitative d'entretiens">
-<meta property="og:description" content="Codez vos entretiens qualitatifs gratuitement, sans installation et sans envoyer vos données sur internet. Logiciel libre (EUPL-1.2) du MiiL, UCLouvain.">
+<meta property="og:title" content="adoq QDA — analyse qualitative d'entretiens, format ouvert qda.md">
+<meta property="og:description" content="Un logiciel libre et gratuit pour coder des entretiens, sans installation et sans envoyer vos données sur internet. Les projets restent lisibles dans n'importe quel éditeur de texte. MiiL, UCLouvain.">
 <meta property="og:url" content="https://www.gregoirelits.eu/adoq-qda.html">
 <meta property="og:image" content="https://gregoirelits.eu/app/adoq-qda/img/espace-de-travail.png">
 <meta property="og:image:alt" content="Espace de travail d'adoq QDA : documents, entretien codé et arbre de codes">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="adoq QDA — logiciel gratuit d'analyse qualitative d'entretiens">
-<meta name="twitter:description" content="Codez vos entretiens qualitatifs gratuitement, sans installation, dans votre navigateur.">
+<meta name="twitter:title" content="adoq QDA — analyse qualitative d'entretiens, format ouvert qda.md">
+<meta name="twitter:description" content="Codez vos entretiens gratuitement, dans le navigateur, dans un format ouvert et lisible.">
 <meta name="twitter:image" content="https://gregoirelits.eu/app/adoq-qda/img/espace-de-travail.png">
 
 <script type="application/ld+json">
@@ -36,7 +36,7 @@
       "@id": "https://www.gregoirelits.eu/adoq-qda.html#app",
       "name": "adoq QDA",
       "alternateName": ["adoq", "adoq QDA — Analyse de données qualitatives"],
-      "description": "Logiciel libre et gratuit d'analyse de données qualitatives pour coder des entretiens, construire un arbre de codes et comparer le codage de deux codeurs. Fonctionne dans le navigateur, hors ligne, sans installation.",
+      "description": "Logiciel libre et gratuit d'analyse de données qualitatives pour coder des entretiens, construire un arbre de codes et comparer le codage de deux codeurs. Fonctionne dans le navigateur, hors ligne, sans installation. Projets enregistrés au format ouvert qda.md (Markdown).",
       "applicationCategory": "EducationalApplication",
       "applicationSubCategory": "Analyse de données qualitatives (CAQDAS)",
       "operatingSystem": "Windows, macOS, Linux, ChromeOS (navigateur web ; Chrome ou Edge recommandés)",
@@ -52,15 +52,17 @@
       "softwareHelp": { "@type": "CreativeWork", "url": "https://gregoirelits.eu/app/adoq-qda/" },
       "codeRepository": "https://github.com/MiiL-UCLouvain/adoqQDA",
       "screenshot": "https://gregoirelits.eu/app/adoq-qda/img/espace-de-travail.png",
+      "fileFormat": ["text/markdown"],
       "featureList": [
-        "Import de retranscriptions d'entretiens et de focus groups",
+        "Import de retranscriptions d'entretiens et de focus groups (.txt)",
+        "Import de corpus Iramuteq",
         "Codage de segments de texte, plusieurs codes par segment",
         "Arbre de codes avec définitions, mémos et journal des modifications",
         "Comparaison de deux codeurs et kappa de Cohen",
         "Vue enseignant pour suivre un groupe d'étudiant·es",
-        "Exports CSV, matrices documents × codes et livre de codes",
-        "Export des entretiens codés vers Word (codes en commentaires) et en page web",
-        "Format de fichier ouvert qda.md"
+        "Export Word (codes en commentaires), page web, CSV et livre de codes",
+        "Format de fichier ouvert qda.md, lisible dans Obsidian ou tout éditeur Markdown",
+        "Conversion vers et depuis REFI-QDA (.qdpx) et depuis LibreQDA, avec des outils libres séparés"
       ],
       "author": { "@id": "https://www.gregoirelits.eu/adoq-qda.html#gl" },
       "publisher": { "@id": "https://www.gregoirelits.eu/adoq-qda.html#miil" }
@@ -93,14 +95,16 @@
         { "@type": "Question", "name": "adoq QDA est-il gratuit ?",
           "acceptedAnswer": { "@type": "Answer", "text": "Oui. adoq QDA est un logiciel libre et gratuit, publié sous licence EUPL-1.2. Il n'y a ni abonnement, ni compte, ni version payante." } },
         { "@type": "Question", "name": "Faut-il installer adoq QDA ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Non. Toute l'application tient dans un seul fichier HTML qui s'ouvre dans un navigateur (Chrome, Edge, Firefox…). Chrome ou Edge sont recommandés. On peut la tester en ligne ou télécharger le fichier et l'utiliser hors ligne." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "Non. Toute l'application tient dans un seul fichier HTML qui s'ouvre dans un navigateur ; Chrome ou Edge sont recommandés. On peut l'essayer en ligne ou télécharger le fichier et l'utiliser hors ligne." } },
         { "@type": "Question", "name": "Mes entretiens sont-ils envoyés sur internet ?",
           "acceptedAnswer": { "@type": "Answer", "text": "Non. adoq QDA fonctionne entièrement dans votre navigateur et n'envoie aucune donnée sur internet. Le projet est enregistré dans un fichier .qda.md sur votre ordinateur." } },
+        { "@type": "Question", "name": "Peut-on ouvrir un projet adoq QDA sans le logiciel ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Oui. Un projet est un fichier texte au format qda.md (Markdown). Il se lit dans n'importe quel éditeur de texte et s'ouvre tel quel dans Obsidian : on y voit le texte des entretiens, et sous chaque paragraphe les codes appliqués, par qui et sur quels mots." } },
+        { "@type": "Question", "name": "Peut-on passer d'adoq QDA à NVivo, MAXQDA ou ATLAS.ti ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Oui, par le standard d'échange REFI-QDA. L'outil libre qdamd-refi convertit un projet qda.md en fichier .qdpx, et un fichier .qdpx en projet qda.md. Comme pour tout transfert REFI-QDA, certaines informations propres à chaque logiciel peuvent ne pas passer." } },
         { "@type": "Question", "name": "Peut-on coder à deux avec adoq QDA ?",
           "acceptedAnswer": { "@type": "Answer", "text": "Oui. Deux codeur·euses peuvent coder le même corpus, fusionner leurs fichiers, mesurer leur accord avec le kappa de Cohen et construire un codage de consensus." } },
-        { "@type": "Question", "name": "À qui s'adresse adoq QDA ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Aux étudiant·es qui apprennent l'analyse qualitative ou préparent un mémoire avec des entretiens, et aux enseignant·es de méthodes qualitatives. Il n'est pas conçu pour les grands projets d'équipes de recherche professionnelles." } }
-        ,{ "@type": "Question", "name": "adoq QDA est-il stable ?",
+        { "@type": "Question", "name": "adoq QDA est-il stable ?",
           "acceptedAnswer": { "@type": "Answer", "text": "C'est un prototype : des bugs peuvent encore survenir, pensez à enregistrer et sauvegarder votre projet. Il est assez stable pour des projets étudiants, mais n'est pas destiné à des projets de recherche professionnels de grande ampleur." } }
       ]
     }
@@ -201,6 +205,8 @@ h3{font-size:19px;color:var(--ink);margin:0 0 6px}
 pre{white-space:pre-wrap;background:#fbfbfb;border:1px solid var(--line);border-radius:var(--radius);padding:16px;overflow-x:auto;font-size:14px;line-height:1.5;margin:0;color:#333}
 pre .k{color:var(--green);font-weight:700}
 pre .c{color:var(--coral)}
+pre .h{color:var(--green);font-weight:700}
+pre .f{color:#7a6a3a}
 .links{list-style:none;padding:0;margin:16px 0 0}
 .links li{border-bottom:1px solid var(--line);padding:12px 0}
 .links li:last-child{border-bottom:0}
@@ -220,6 +226,25 @@ details p{margin:0 0 16px}
 .cite{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:0 0 14px;font-size:16px}
 .cite p{margin:0}
 .cite .lab{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;margin-bottom:6px}
+
+/* Format et imports/exports */
+#format p,#format ol,#format pre,#format .links,#format h2{max-width:860px}
+.principles{list-style:none;counter-reset:p;padding:0;margin:14px 0 0}
+.principles li{counter-increment:p;position:relative;padding-left:46px;margin:0 0 16px}
+.principles li::before{content:counter(p);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.principles b{color:var(--ink)}
+.tablewrap{overflow-x:auto;margin:12px 0 8px;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.45}
+th{background:var(--teal);color:#fff;text-align:left;padding:10px 12px;font-size:14px}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+td small{display:block;color:var(--muted);font-size:13.5px}
+tr.us td{background:var(--mint)}
+.yes{color:var(--green);font-weight:700}
+.no{color:var(--coral);font-weight:700}
+.tag{display:inline-block;background:var(--orange);color:#2b1a00;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.05em;padding:1px 7px;border-radius:4px;margin-right:5px;vertical-align:1px}
+.caption{font-size:14px;color:var(--muted);margin:4px 0 18px}
+.io{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media (max-width:900px){.io{grid-template-columns:1fr}}
 
 /* Pied de page */
 footer{background:var(--ink);color:#d9d9d9;padding:36px 0;font-size:15px}
@@ -259,7 +284,8 @@ footer a{color:#fff}
     </a>
     <nav class="nav" aria-label="Navigation principale">
       <a href="#fonctions">Fonctions</a>
-      <a href="#format">Format ouvert</a>
+      <a href="#format">Format qda.md</a>
+      <a href="#imports-exports">Imports et exports</a>
 	  <a href="https://gregoirelits.eu/app/adoq-qda/">Manuel</a>
       <a href="#faq">FAQ</a>
       <a class="keep" href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html">Essayer en ligne</a>
@@ -274,12 +300,12 @@ footer a{color:#fff}
       <div>
         <p class="kicker">Analyse de données qualitatives</p>
         <h1>adoq QDA, un logiciel open source pour analyser vos entretiens qualitatifs</h1>
-        <p class="lead">Importez vos retranscriptions, surlignez des passages, attribuez-leur des codes et organisez-les en arbre. adoq QDA est un logiciel libre de codage qualitatif pensé pour apprendre et enseigner l'analyse d'entretiens. Il s'ouvre dans le navigateur, sans installation ni compte.</p>
+        <p class="lead">Importez vos retranscriptions, surlignez des passages, attribuez-leur des codes et organisez-les en arbre. adoq QDA est un logiciel libre de codage qualitatif pensé pour apprendre et enseigner l'analyse d'entretiens. Il s'ouvre dans le navigateur, sans installation ni compte, et enregistre chaque projet dans un format ouvert, qda.md, que l'on peut lire sans lui.</p>
         <div class="btns">
           <a class="btn btn-primary" href="https://gregoirelits.eu/app/adoq-qda/">⬇ Télécharger adoq QDA</a>
           <a class="btn btn-ghost" href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html">▶ Essayer en ligne</a>
         </div>
-        <p class="new"><span>Nouveau</span> Version 0.5 : exportez vos entretiens codés vers Word ou en page web. <a href="#versions">Voir les nouveautés</a></p>
+        <p class="new"><span>Nouveau</span> Version 0.5 : export des entretiens codés vers Word ou en page web. Des outils libres convertissent aussi les projets depuis et vers REFI-QDA, et depuis LibreQDA. <a href="#imports-exports">Voir les imports et exports</a></p>
         <ul class="chips" aria-label="En bref">
           <li>Gratuit</li><li>Logiciel libre EUPL-1.2</li><li>Sans installation</li><li>Fonctionne hors ligne</li><li>Aucune donnée envoyée</li>
         </ul>
@@ -309,12 +335,12 @@ footer a{color:#fff}
       <h2>Ce que fait adoq QDA</h2>
       <p class="intro">Toutes les étapes d'une analyse thématique d'entretiens ou de focus groups, de l'import des retranscriptions à l'export des résultats.</p>
       <div class="grid">
-        <article class="card"><h3>Importer des entretiens</h3><p>Importez vos retranscriptions. Questions et réponses sont distinguées, chaque locuteur reçoit un pseudo et des caractéristiques (âge, genre, profession…).</p></article>
+        <article class="card"><h3>Importer des entretiens</h3><p>Importez vos retranscriptions ou un corpus Iramuteq. Questions et réponses sont distinguées, chaque locuteur reçoit un pseudo et des caractéristiques (âge, genre, profession…).</p></article>
         <article class="card"><h3>Coder des segments</h3><p>Surlignez un passage et attribuez-lui un code. Un même segment peut recevoir plusieurs codes.</p></article>
         <article class="card"><h3>Construire l'arbre de codes</h3><p>Créez, déplacez et fusionnez des codes, avec leur définition et leurs mémos. Un journal garde la trace de chaque modification et de son motif.</p></article>
         <article class="card"><h3>Coder à plusieurs</h3><p>Comparez le codage de deux codeur·euses, calculez le kappa de Cohen et construisez un codage de consensus.</p></article>
         <article class="card"><h3>Vue enseignant</h3><p>Rassemblez les projets d'un groupe d'étudiant·es pour suivre leur progression et comparer leurs grilles d'analyse.</p></article>
-        <article class="card"><h3>Exporter les résultats</h3><p>Livre de codes, segments codés en CSV, matrices documents × codes et locuteurs × codes. <strong>Nouveau :</strong> entretiens codés en Word (codes en commentaires dans la marge) ou en page web (codes en couleur, filtres, vue par code, tableau de synthèse, impression).</p></article>
+        <article class="card"><h3>Exporter les résultats</h3><p>Entretiens codés en Word (codes en commentaires) ou en page web, segments et matrices en CSV, livre de codes, projet qda.md. <a href="#imports-exports">Tous les formats</a></p></article>
       </div>
     </div>
   </section>
@@ -344,17 +370,104 @@ footer a{color:#fff}
         <p>adoq QDA <strong>n'envoie aucune donnée sur internet</strong> : pas de serveur, pas de compte, pas de suivi. Votre projet est un fichier que vous enregistrez, copiez, sauvegardez et pouvez rendre à votre enseignant·e. C'est un point important pour des entretiens qui contiennent souvent des informations personnelles.</p>
         <p><a href="https://gregoirelits.eu/app/adoq-qda/">Télécharger adoq QDA →</a> · <a href="https://gregoirelits.eu/app/adoq-qda/adoq-QDA-0.5.html">ou l'essayer en ligne</a></p>
       </div>
-      <div id="format">
-        <h2>Un format ouvert : qda.md</h2>
-        <p>Un projet adoq QDA est un simple fichier texte Markdown, lisible dans n'importe quel éditeur. Le codage n'est pas enfermé dans une boîte noire : on voit exactement ce qui a été codé, et le fichier restera lisible dans vingt ans.</p>
-<pre aria-label="Extrait d'un fichier qda.md"><span class="k">### E01-004</span>
-locuteur:: Marie
+      <div>
+        <h2>Un projet, un fichier texte</h2>
+        <p>Le projet n'est pas enfermé dans adoq QDA : c'est un fichier texte au format ouvert <strong>qda.md</strong>, que vous pouvez ouvrir dans n'importe quel éditeur, archiver, déposer ou rendre à votre enseignant·e. <a href="#format">Pourquoi ce format →</a></p>
+        <p>Pour aller plus loin, il se convertit vers d'autres logiciels d'analyse qualitative. <a href="#imports-exports">Imports et exports →</a></p>
+      </div>
+    </div>
+  </section>
 
-Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
+  <section id="format">
+    <div class="wrap">
+      <h2>Le format qda.md : un codage qui ne reste pas enfermé dans le logiciel</h2>
+      <p>Dans une recherche qualitative, le codage est le cœur interprétatif du travail. Pourtant, la plupart des logiciels d'analyse qualitative l'enregistrent dans un fichier que seul ce logiciel sait ouvrir. Il faut alors une licence, et la bonne version, pour relire son propre travail ; un directeur de mémoire ou un relecteur ne peut pas vérifier un codage sans ce même logiciel ; un projet déposé dans un entrepôt de données risque de devenir illisible quand le logiciel change ou disparaît.</p>
+      <p>Le format <strong>qda.md</strong>, développé pour adoq QDA et pour sa version de recherche QDA-md, répond à ce problème par un choix simple : le projet entier — textes, codes, codages, mémos et histoire de l'arbre de codes — est écrit en <strong>Markdown</strong>, c'est-à-dire en texte brut. Ce que l'on lit est exactement ce que le logiciel traite : il n'y a ni format interne, ni format d'export.</p>
+
+<pre aria-label="Extrait d'un projet au format qda.md"><span class="h">### E01-004</span>
+<span class="f">locuteur:: Marie</span>
+
+Franchement, j'ai l'impression qu'ils sont à la solde des politiques. Et puis ce sont toujours les mêmes mauvaises nouvelles, à un moment je décroche.
 
 <span class="c">&gt; [!codage]-
-&gt; - #defiance-medias @gl : « à la solde des politiques »</span></pre>
-        <p style="font-size:14px;color:var(--muted);margin-top:8px">Un paragraphe codé : identifiant stable, locuteur, texte, puis la ligne de codage (codes, codeur, citation exacte).</p>
+&gt; - #defiance-medias #dependance-politique @gl : « à la solde des politiques »
+&gt; - #fatigue-info @zoe : « ce sont toujours les mêmes mauvaises nouvelles, à un moment je décroche »</span></pre>
+      <p class="caption">Un paragraphe codé par deux personnes : un identifiant stable, le locuteur, le texte, puis une ligne par codage — les codes, la personne qui a codé et la citation exacte du passage.</p>
+
+      <h3>Ce que ce choix permet</h3>
+      <ol class="principles">
+        <li><b>Lire le codage sans logiciel.</b> Un projet s'ouvre dans n'importe quel éditeur de texte. Sous chaque paragraphe, on lit quels codes ont été appliqués, par qui et sur quels mots. Pour un programme, la même structure obéit à une grammaire courte, publiée dans la spécification.</li>
+        <li><b>Désigner le passage par une citation, pas par des positions.</b> Les autres formats repèrent un passage codé par des positions en caractères, qui n'ont aucun sens à la lecture. qda.md cite les mots exacts : la ligne dit au lecteur ce qui a été codé, et au programme où le trouver. Le texte de l'entretien n'est jamais modifié par le codage.</li>
+        <li><b>Travailler aussi dans Obsidian.</b> Le format reprend les conventions d'Obsidian (titres, propriétés, encadrés repliables, tags). Un projet s'y ouvre tel quel : les codes apparaissent dans le panneau des tags, et l'on peut corriger un mémo ou relire un entretien sans ouvrir le logiciel de codage.</li>
+        <li><b>Sortir de la boîte noire.</b> Chaque codage, chaque décision de consensus et chaque opération sur l'arbre de codes (création, fusion, scission, avec son motif) est une ligne lisible. La généalogie du cadre de codage devient presque immédiatement une annexe méthodologique.</li>
+        <li><b>Coder à plusieurs sans rien écraser.</b> Chaque codage est une ligne signée par son auteur·e. Réunir deux copies revient à réunir des lignes : les désaccords se lisent directement sous chaque paragraphe. Un projet en texte brut se versionne aussi avec Git, ligne par ligne.</li>
+        <li><b>Archiver et partager.</b> Un fichier qda.md est du texte UTF-8 qui porte sa version de format et les métadonnées du projet, et ne dépend d'aucun logiciel pour être lu : transparence, autodocumentation et faibles dépendances sont trois des critères de pérennité de la Library of Congress. Déposé avec un DOI, il reste vérifiable : tout chiffre publié (nombre de passages codés, accord entre codeurs) peut être recalculé à partir des fichiers.</li>
+      </ol>
+
+      <h3>Comparé aux formats existants</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Famille de formats</th><th>Lisible sans le logiciel</th><th>Modifiable à la main</th><th>Archivage</th></tr></thead>
+          <tbody>
+            <tr><td>Fichiers de projet propriétaires<small>NVivo, ATLAS.ti, MAXQDA</small></td><td class="no">non</td><td class="no">non</td><td>déconseillé par les entrepôts</td></tr>
+            <tr><td>Bases de données SQLite<small>Taguette, QualCoder</small></td><td>avec un outil SQL</td><td>difficilement</td><td>format ouvert, schéma propre à chaque logiciel</td></tr>
+            <tr><td>Standard d'échange REFI-QDA<small>.qdpx, export de la plupart des logiciels</small></td><td>XML, peu lisible</td><td class="no">non</td><td class="yes">recommandé</td></tr>
+            <tr class="us"><td><b>qda.md</b><small>adoq QDA, QDA-md</small></td><td class="yes">oui, texte brut</td><td class="yes">oui</td><td>texte brut autodocumenté</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caption">D'après le tableau 1 du <a href="https://hdl.handle.net/2078.5/282719">working paper</a>, complété par la ligne qda.md.</p>
+
+      <p>qda.md ne remplace pas REFI-QDA : c'est un format de travail et d'archivage, que l'on peut convertir vers ce standard d'échange pour passer à un logiciel commercial (voir <a href="#imports-exports">Imports et exports</a>). Ses choix ont aussi un prix, assumé : il ne code que du texte (ni images, ni sons, ni vidéos) ; un passage dont le texte est corrigé après le codage peut ne plus être retrouvé (il est alors signalé, jamais supprimé) ; et un fichier lisible par tous l'est aussi par quiconque y accède, ce qui impose de pseudonymiser les entretiens avant tout partage.</p>
+
+      <ul class="links">
+        <li><a href="https://hdl.handle.net/2078.5/282719">Working paper : qda.md, un format ouvert, lisible et pérenne pour les données qualitatives codées</a><span>Les raisons du format, ses principes, ses usages et ses limites</span></li>
+        <li><a href="https://research.dial.uclouvain.be/entities/publication/ab759ebd-3933-452c-b110-52ad3aa04089">Spécification complète du format qda.md, version 1 (DIAL, UCLouvain)</a><span>Grammaire, règles de lecture et garanties attendues des logiciels, avec un projet d'exemple</span></li>
+        <li><a href="https://github.com/MiiL-UCLouvain/qdamd-format">github.com/MiiL-UCLouvain/qdamd-format</a><span>Spécification, exemples et outils de conversion</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt" id="imports-exports">
+    <div class="wrap">
+      <h2>Imports et exports</h2>
+      <p>Un projet entre dans adoq QDA et en sort sous plusieurs formes. Certaines conversions se font dans l'application ; celles qui touchent aux formats d'autres logiciels passent par de petits <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">outils libres, publiés avec le format</a>, qui produisent ou lisent un projet qda.md.</p>
+
+      <div class="io"><div>
+      <h3>Faire entrer des données</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Source</th><th>Comment</th></tr></thead>
+          <tbody>
+            <tr><td>Retranscriptions d'entretiens et de focus groups<small>fichiers texte (.txt)</small></td><td>Dans adoq QDA (Importer). Les locuteurs et leurs caractéristiques sont demandés à l'import.</td></tr>
+            <tr><td>Corpus Iramuteq<small>.txt aux lignes étoilées <code>**** *ID_1373 *age_jeune</code></small></td><td>Dans adoq QDA. Chaque réponse devient un paragraphe, et ses variables sont gardées.</td></tr>
+            <tr><td>Projets QDA-md</td><td>Dans adoq QDA (version de recherche, même format).</td></tr>
+            <tr><td>REFI-QDA<small>projet .qdpx, livre de codes .qdc</small></td><td><span class="tag">Nouveau</span> Outil <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">qdamd-refi</a> : un projet exporté de NVivo, MAXQDA, ATLAS.ti ou d'un autre logiciel compatible devient un projet qda.md.</td></tr>
+            <tr><td><a href="https://www.libreqda.org/">LibreQDA</a> / Taguette<small>export SQLite du projet</small></td><td><span class="tag">Nouveau</span> Outil <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">exportlibreqda</a> : textes, arbre de codes et codages sont repris ; pour un corpus Iramuteq, le texte est recalé sur le .txt d'origine.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      </div><div>
+      <h3>Faire sortir des résultats</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Format</th><th>Usage</th></tr></thead>
+          <tbody>
+            <tr><td>qda.md<small>fichier unique ou dossier (un fichier par entretien)</small></td><td>Le projet lui-même : à rendre, archiver, versionner, ouvrir dans Obsidian ou dans QDA-md.</td></tr>
+            <tr><td>Word (.docx)</td><td>Les entretiens, avec chaque codage en commentaire dans la marge, posé sur le passage codé, et une annexe des codes.</td></tr>
+            <tr><td>Page web (.html)</td><td>Les entretiens, avec les codes en couleur, des filtres par codeur·euse, une vue par code, un tableau documents × codes et une mise en page pour l'impression.</td></tr>
+            <tr><td>CSV et livre de codes</td><td>Segments codés, matrices documents × codes et locuteurs × codes pour un tableur ou un logiciel de statistiques ; livre de codes en Markdown.</td></tr>
+            <tr><td>REFI-QDA<small>.qdpx et .qdc</small></td><td><span class="tag">Nouveau</span> Outil <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">qdamd-refi</a> : pour poursuivre l'analyse dans un logiciel compatible REFI-QDA.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      </div></div>
+      <div class="note">
+        <strong>À propos des outils de conversion</strong>
+        <p>Ce sont de petits programmes Python (3.8 ou plus récent, sans autre dépendance), que l'on lance par un double-clic ou en y déposant un fichier. Ils ne modifient jamais le fichier d'origine et écrivent un rapport de conversion. Comme pour tout échange REFI-QDA, certaines informations propres à un logiciel peuvent ne pas passer d'un format à l'autre. Ces outils sont récents : les retours sur des projets réels sont particulièrement bienvenus.</p>
+        <p><a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">Télécharger les outils de conversion sur GitHub →</a></p>
       </div>
     </div>
   </section>
@@ -376,6 +489,7 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
           <h3>Le format qda.md</h3>
           <ul class="links">
             <li><a href="https://github.com/MiiL-UCLouvain/qdamd-format">github.com/MiiL-UCLouvain/qdamd-format</a><span>Spécification du format, exemples et outils de vérification</span></li>
+            <li><a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">Outils de conversion</a><span>qdamd-refi (REFI-QDA ⇄ qda.md) et exportlibreqda (<a href="https://www.libreqda.org/" style="font-weight:400">LibreQDA</a> → qda.md)</span></li>
             <li><a href="https://research.dial.uclouvain.be/entities/publication/ab759ebd-3933-452c-b110-52ad3aa04089">Spécification complète du format (DIAL, UCLouvain)</a><span>Document de référence de la version 1</span></li>
             <li><a href="https://hdl.handle.net/2078.5/282719">Working paper : pourquoi un format ouvert ?</a><span>qda.md : un format ouvert, lisible et pérenne pour les données qualitatives codées</span></li>
           </ul>
@@ -395,7 +509,7 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
     </div>
   </section>
 
-  <section class="alt" id="versions">
+  <section id="versions">
     <div class="wrap split">
       <div>
         <h2>Nouveautés de la version 0.5</h2>
@@ -422,12 +536,14 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
     </div>
   </section>
 
-  <section id="faq">
+  <section class="alt" id="faq">
     <div class="wrap">
       <h2>Questions fréquentes</h2>
       <details><summary>adoq QDA est-il gratuit ?</summary><p>Oui. adoq QDA est un logiciel libre et gratuit, publié sous licence EUPL-1.2. Il n'y a ni abonnement, ni compte, ni version payante.</p></details>
       <details><summary>Faut-il installer adoq QDA ?</summary><p>Non. Toute l'application tient dans un seul fichier HTML qui s'ouvre dans un navigateur ; Chrome ou Edge sont recommandés. On peut la tester en ligne ou enregistrer le fichier et l'utiliser hors ligne.</p></details>
       <details><summary>Mes entretiens sont-ils envoyés sur internet ?</summary><p>Non. adoq QDA fonctionne entièrement dans votre navigateur et n'envoie aucune donnée sur internet. Le projet est enregistré dans un fichier <code>.qda.md</code> sur votre ordinateur.</p></details>
+      <details><summary>Peut-on ouvrir un projet adoq QDA sans le logiciel ?</summary><p>Oui. Un projet est un fichier texte au format qda.md. Il se lit dans n'importe quel éditeur et s'ouvre tel quel dans Obsidian : on y voit le texte des entretiens et, sous chaque paragraphe, les codes appliqués, par qui et sur quels mots.</p></details>
+      <details><summary>Peut-on passer d'adoq QDA à NVivo, MAXQDA ou ATLAS.ti ?</summary><p>Oui, par le standard d'échange REFI-QDA. L'outil libre <a href="https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools">qdamd-refi</a> convertit un projet qda.md en fichier <code>.qdpx</code>, et l'inverse. Comme pour tout transfert REFI-QDA, certaines informations propres à chaque logiciel peuvent ne pas passer.</p></details>
       <details><summary>Peut-on coder à deux ?</summary><p>Oui. Deux codeur·euses peuvent coder le même corpus, fusionner leurs fichiers, mesurer leur accord avec le kappa de Cohen et construire un codage de consensus.</p></details>
       <details><summary>À qui s'adresse adoq QDA ?</summary><p>Aux étudiant·es qui apprennent l'analyse qualitative ou préparent un mémoire avec des entretiens, et aux enseignant·es de méthodes qualitatives. Il n'est pas conçu pour les grands projets d'équipes de recherche professionnelles.</p></details>
       <details><summary>adoq QDA est-il stable ?</summary><p>C'est un prototype : des bugs peuvent encore survenir, pensez à enregistrer et sauvegarder votre projet. Il est assez stable pour des projets étudiants, mais n'est pas destiné à des projets de recherche professionnels de grande ampleur.</p></details>
@@ -436,7 +552,7 @@ Franchement, j'ai l'impression qu'ils sont à la solde des politiques.
     </div>
   </section>
 
-  <section class="alt" id="citer">
+  <section id="citer">
     <div class="wrap">
       <h2>Citer adoq QDA et le format qda.md</h2>
       <div class="cite"><p class="lab">Le logiciel</p><p>Lits, G. (2026). <em>adoq QDA</em> (version 0.5) [logiciel]. Media Innovation and Intelligibility Lab (MiiL), UCLouvain. <a href="https://github.com/MiiL-UCLouvain/adoqQDA">https://github.com/MiiL-UCLouvain/adoqQDA</a></p></div>
