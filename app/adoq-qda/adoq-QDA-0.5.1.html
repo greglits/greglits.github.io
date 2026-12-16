@@ -3605,7 +3605,7 @@ function importDialog(preFiles = null, startTab = 'f') {
     html: `<div class="tabs"><button type="button" class="on" data-tab="f">Fichiers</button><button type="button" data-tab="c">Coller un texte</button><button type="button" data-tab="q">Projet QDA-md</button><button type="button" data-tab="o">Autres logiciels</button></div>
       <div data-pane="f"><p><button type="button" class="primary" id="impbtn">Choisir des fichiers…</button> <span class="muted">.txt ou .docx, plusieurs à la fois (ou glissez-les dans la fenêtre)</span></p></div>
       <div data-pane="c" hidden><label class="f">Nom de l’entretien</label><input type="text" data-nofocus id="pname" placeholder="Entretien 1 — Marie"><label class="f">Texte</label><textarea id="ptext" style="min-height:160px"></textarea><p><button type="button" id="padd">Ajouter à la liste</button></p></div>
-      <div data-pane="o" hidden><p>Projets de <b>NVivo, MAXQDA, ATLAS.ti</b> (format d’échange REFI-QDA), de <b>LibreQDA</b> ou de <b>Taguette</b>.</p>${convertersHTML('import')}</div>
+      <div data-pane="o" hidden><p>Projets de <b>NVivo, MAXQDA, ATLAS.ti</b> (format d’échange REFI-QDA), ou de <b>LibreQDA</b>.</p>${convertersHTML('import')}</div>
       <div data-pane="q" hidden><p>Ajoutez à ce projet un <b>projet QDA-md</b> (version de recherche) ou un projet adoq exporté en dossier : le dossier qui contient <span class="kbd">arbre.md</span> et <span class="kbd">donnees/</span>, une archive <span class="kbd">.zip</span> de ce dossier, ou un autre fichier <span class="kbd">.qda.md</span>. Ses entretiens, ses codes, ses mémos et ses codages sont <b>ajoutés</b> ; rien n’est effacé dans votre projet.</p>
         <p><button type="button" class="primary" id="qdir">Choisir un dossier…</button> <button type="button" id="qzip">Choisir un .zip ou un .qda.md…</button></p><div id="qinfo"></div></div>
       <div id="implist"></div>
@@ -4161,7 +4161,6 @@ function convertersHTML(dir) {
     : `<ul>
         <li><b>NVivo, MAXQDA, ATLAS.ti, QualCoder</b> : exportez le projet au format d’échange <b>REFI-QDA</b> (<span class="kbd">.qdpx</span>), puis convertissez-le avec <span class="kbd">qdamd-refi</span>.</li>
         <li><b>LibreQDA</b> : exportez le projet, puis convertissez-le avec le convertisseur LibreQDA.</li>
-        <li><b>Taguette</b> : exportez le projet, puis convertissez-le avec le convertisseur Taguette.</li>
       </ul>
       <p>Chaque convertisseur produit un projet au format qda.md (<span class="kbd">.qda.md</span>). Ouvrez-le avec <b>Ouvrir</b>, ou ajoutez-le à votre projet avec l’onglet <b>Projet QDA-md</b> de cette fenêtre. Lisez le rapport de conversion avant de travailler sur le projet converti.</p>`;
   return `<div class="toolsbox">

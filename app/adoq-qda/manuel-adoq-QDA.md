@@ -245,7 +245,7 @@ Les projets de l’ancien format QDA-md (0.9) sont convertis au passage. Les not
 
 > **Pour utilisateurs et utilisatrices averti·es** — adoq QDA ne lit pas directement les projets d’autres logiciels. L’onglet **Autres logiciels** de la fenêtre **＋ Importer** explique la marche à suivre.
 
-Les projets de **NVivo, MAXQDA, ATLAS.ti** (exportés au format d’échange REFI-QDA, `.qdpx`), de **LibreQDA** ou de **Taguette** passent d’abord par un petit convertisseur, à télécharger dans le [dossier des outils du format qda.md sur GitHub](https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools/). Ces convertisseurs s’utilisent hors du navigateur et demandent Python 3.
+Les projets de **NVivo, MAXQDA, ATLAS.ti** (exportés au format d’échange REFI-QDA, `.qdpx`), ou de **LibreQDA** passent d’abord par un petit convertisseur, à télécharger dans le [dossier des outils du format qda.md sur GitHub](https://github.com/MiiL-UCLouvain/qdamd-format/tree/main/tools/). Ces convertisseurs s’utilisent hors du navigateur et demandent Python 3.
 
 Chaque convertisseur produit un projet au format qda.md (`.qda.md`). Ouvrez-le avec **Ouvrir**, ou ajoutez-le à votre projet avec l’onglet **Projet QDA-md** (voir ci-dessus). Lisez le rapport de conversion avant de travailler sur le projet converti, et gardez le projet d’origine.
 
